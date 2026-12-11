@@ -5,7 +5,7 @@
 <a href="https://github.com/Pranay-Kumar-02">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=C084FC&center=true&vCenter=true&width=760&height=40&lines=Building+AI-native+security+tools;LLMs+%C2%B7+RAG+%C2%B7+Agentic+AI+%C2%B7+Threat+Intelligence;AI%2FML+%26+Full-Stack+Intern+%40+10X+Technologies;B.Tech+CSE+(Information+Security)+%40+VIT+Vellore" alt="Typing intro" />
 </a>
-
+asdfgn
 <br/>
 
 <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaborations-7C3AED?style=for-the-badge" alt="Open to internships" />
