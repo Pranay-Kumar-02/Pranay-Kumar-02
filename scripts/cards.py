@@ -29,6 +29,7 @@ PROJECTS: dict[str, dict] = {
         "tech": ["Python", "FastAPI", "Whisper", "FFmpeg", "Docker"],
     },
     "flux-v2x": {
+        "palette": (0.18, 0.03, 0.72, 0.12, 0.7, 0.16),
         "title": "FluxV2X",
         "tagline": "Context-aware network security for vehicular networks",
         "points": [
@@ -39,6 +40,7 @@ PROJECTS: dict[str, dict] = {
         "tech": ["Python", "FastAPI", "scikit-learn", "SUMO", "TypeScript", "Three.js"],
     },
     "elucis-ai": {
+        "palette": (0.88, 0.12, 0.36, 0.05, 0.72, 0.18),
         "title": "Elucis AI",
         "tagline": "Evidence-led customer intelligence",
         "points": [
@@ -49,6 +51,7 @@ PROJECTS: dict[str, dict] = {
         "tech": ["FastAPI", "React", "PostgreSQL", "pgvector", "Ollama"],
     },
     "supportflow-ai": {
+        "palette": (0.58, 0.08, 0.4, 0.05, 0.98, 0.25),
         "title": "SupportFlow AI",
         "tagline": "Agentic customer support automation",
         "points": [
@@ -59,6 +62,7 @@ PROJECTS: dict[str, dict] = {
         "tech": ["LangGraph", "LangChain", "Ollama", "RAG", "SQLite"],
     },
     "veyra-visual-compiler": {
+        "palette": (0.55, 0.22, 0.82, 0.27, 0.95, 0.36),
         "title": "Veyra Visual Compiler",
         "tagline": "Watch a program compile, stage by stage",
         "points": [
@@ -79,6 +83,7 @@ PROJECTS: dict[str, dict] = {
         "tech": ["TypeScript", "SQL", "PostgreSQL", "Docker", "CI"],
     },
     "spendly": {
+        "palette": (0.72, 0.1, 0.88, 0.14, 0.38, 0.05),
         "title": "Spendly",
         "tagline": "AI-powered personal finance",
         "points": [
@@ -132,6 +137,7 @@ def project_card(repo: dict, index: int, total: int, max_stars: int) -> str:
     }
     lang = repo.get("language") or "Other"
     colour, palette = LANGUAGES.get(lang, OTHER)
+    palette = info.get("palette", palette)
     right = index % 2 == 1
     pcx, pcy, pr = (w - 160 if right else 160), 140, 72
     tx = 70 if right else 320

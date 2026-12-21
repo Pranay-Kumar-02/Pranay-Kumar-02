@@ -41,7 +41,7 @@
 <clipPath id="c7ppc"><circle cx="840" cy="140" r="72"/></clipPath>
 <filter id="c7psurf" x="631" y="36" width="418" height="209" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
   <feTurbulence type="fractalNoise" baseFrequency="0.00764 0.12500" numOctaves="4" seed="11"/>
-  <feColorMatrix type="matrix" values="0.95 0 0 0 0.16 0.72 0 0 0 0.08 0.32 0 0 0 0.03 0 0 0 0 1"/>
+  <feColorMatrix type="matrix" values="0.72 0 0 0 0.1 0.88 0 0 0 0.14 0.38 0 0 0 0.05 0 0 0 0 1"/>
 </filter>
 <filter id="c7pstorm" x="631" y="36" width="418" height="209" filterUnits="userSpaceOnUse">
   <feTurbulence type="turbulence" baseFrequency="0.02222 0.09722" numOctaves="3" seed="16"/>
