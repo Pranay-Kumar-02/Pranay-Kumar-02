@@ -52,102 +52,36 @@ I build software at the intersection of **AI and security**: LLM-powered threat 
 
 - **Working:** AI/ML, Model Training & Full-Stack Engineering Intern at **10X Technologies** (since Aug 2026), covering model training workflows, large-scale data collection, OCR and transcription, and LLM / RAG / ONNX / GGUF pipelines.
 - **Red-teaming:** hardening the output scorers of AI red-teaming toolkits (Microsoft PyRIT, NVIDIA garak).
-- **Building:** five projects across AI security, data engineering, compilers, agents and fintech (below).
+- **Building:** AI security, network security, data engineering, product intelligence, compilers, agents and fintech (below).
 - **Learning:** LLM engineering, AI agents, Hugging Face, system design, advanced security.
 
 <br/>
 
-## ✦ &nbsp;Featured Planets
+## ✦ &nbsp;Planetary Systems
 
-Every one of these taught me something different. Each is built end to end.
+Every project I've built, each its own world. Click a planet to land on its repository.
 
-<table>
-  <tr>
-    <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/sentinel-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=sentinel-ai&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Sentinel AI" /></a>
-    </td>
-    <td width="54%" valign="top">
-      <h3>Sentinel AI</h3>
-      <b>AI-native cyber threat intelligence</b>
-      <ul>
-        <li>Two independent tracks, LLM reasoning plus OSINT (VirusTotal, WHOIS, Safe Browsing, typosquatting), reconciled by severity-ranked escalation</li>
-        <li>Forensics for screenshots, QR codes, PDF/DOCX and raw email (SPF, DKIM, DMARC)</li>
-        <li>3D live threat globe, breach monitor and MITRE ATT&amp;CK mapping</li>
-      </ul>
-      <sub><code>React</code> <code>Three.js</code> <code>FastAPI</code> <code>Python</code> <code>OpenRouter</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/textora-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=textora-engine&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Textora Engine" /></a>
-    </td>
-    <td width="54%" valign="top">
-      <h3>Textora Engine</h3>
-      <b>Video to clean, reproducible AI datasets</b>
-      <ul>
-        <li>Caption-first ingestion with a faster-whisper fallback, normalization and quality gates</li>
-        <li>Durable SQLite-WAL job queue, lineage manifests, dataset versioning and a RAG chunker</li>
-        <li>SSRF-hardened, 97 automated tests, CLI + REST API + Python SDK</li>
-      </ul>
-      <sub><code>Python</code> <code>FastAPI</code> <code>FFmpeg</code> <code>Docker</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/veyra-visual-compiler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=veyra-visual-compiler&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Veyra Visual Compiler" /></a>
-    </td>
-    <td width="54%" valign="top">
-      <h3>Veyra Visual Compiler</h3>
-      <b>Interactive compiler workspace for VCL</b>
-      <ul>
-        <li>Watch source flow through tokens, AST, symbol table and semantic analysis in real time</li>
-        <li>Live diagnostics while you type</li>
-        <li>Interpreted output visualization alongside every stage</li>
-      </ul>
-      <sub><code>Python</code> <code>Compiler Design</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/supportflow-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=supportflow-ai&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="SupportFlow AI" /></a>
-    </td>
-    <td width="54%" valign="top">
-      <h3>SupportFlow AI</h3>
-      <b>Agentic customer support automation</b>
-      <ul>
-        <li>Supervisor agent classifies intent and routes to Sales, Technical, Billing and Account agents</li>
-        <li>RAG knowledge retrieval with persistent conversation memory</li>
-        <li>Runs on local models through Ollama</li>
-      </ul>
-      <sub><code>LangGraph</code> <code>LangChain</code> <code>Ollama</code> <code>RAG</code> <code>SQLite</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/spendly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=spendly&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Spendly" /></a>
-    </td>
-    <td width="54%" valign="top">
-      <h3>Spendly</h3>
-      <b>AI-powered personal finance</b>
-      <ul>
-        <li>Budgeting, expense analytics and goal management with visual insights</li>
-        <li>AI financial advisor and chatbot with Indian-language support</li>
-        <li>Designed for Indian families, students and senior citizens</li>
-      </ul>
-      <sub><code>React</code> <code>Framer Motion</code> <code>Recharts</code> <code>OpenRouter</code> <code>Vercel</code></sub>
-    </td>
-  </tr>
-</table>
+<!-- PROJECTS:START -->
+<div align="center">
+<a href="https://github.com/Pranay-Kumar-02/sentinel-ai"><img src="./assets/project-01.svg" width="100%" alt="Sentinel AI" /></a>
+<a href="https://github.com/Pranay-Kumar-02/textora-engine"><img src="./assets/project-02.svg" width="100%" alt="Textora Engine" /></a>
+<a href="https://github.com/Pranay-Kumar-02/flux-v2x"><img src="./assets/project-03.svg" width="100%" alt="FluxV2X" /></a>
+<a href="https://github.com/Pranay-Kumar-02/elucis-ai"><img src="./assets/project-04.svg" width="100%" alt="Elucis AI" /></a>
+<a href="https://github.com/Pranay-Kumar-02/supportflow-ai"><img src="./assets/project-05.svg" width="100%" alt="SupportFlow AI" /></a>
+<a href="https://github.com/Pranay-Kumar-02/veyra-visual-compiler"><img src="./assets/project-06.svg" width="100%" alt="Veyra Visual Compiler" /></a>
+<a href="https://github.com/Pranay-Kumar-02/trafiora"><img src="./assets/project-07.svg" width="100%" alt="Trafiora" /></a>
+<a href="https://github.com/Pranay-Kumar-02/spendly"><img src="./assets/project-08.svg" width="100%" alt="Spendly" /></a>
+<a href="https://github.com/Pranay-Kumar-02/pranay-portfolio"><img src="./assets/project-09.svg" width="100%" alt="Engineering Portfolio" /></a>
+</div>
+<!-- PROJECTS:END -->
 
 <br/>
 
 ## ✦ &nbsp;Open-Source Missions
 
-| Mission | Organization | What I shipped | Status |
-|---|---|---|---|
-| [ReactiveUI](https://github.com/reactiveui/ReactiveUI) | .NET Foundation | Fixes to the WPF, WinUI, WinForms and MAUI packages | Released in 24.3.0 |
-| [PyRIT](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3APranay-Kumar-02) | Microsoft (AI Red Team) | Security-scorer bypass fixes: path traversal, netcat reverse shells, LDAP and SQL injection | In review |
-| [garak](https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3APranay-Kumar-02) | NVIDIA | Config validation for `eval_threshold` and `generations` | In review |
+<div align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+author%3APranay-Kumar-02+-user%3APranay-Kumar-02"><img src="./assets/missions.svg" width="100%" alt="Open-source missions: Microsoft PyRIT, NVIDIA garak, ReactiveUI, zero-cost-crm and 10X Technologies" /></a>
+</div>
 
 **Sentinel AI** and **Textora Engine** are MIT-licensed and open to issues and PRs.
 

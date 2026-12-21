@@ -298,16 +298,20 @@
 
 
 <circle cx="1085" cy="236" r="164.70000000000002" fill="url(#hphaze)"/>
+
 <g transform="translate(1085 236) rotate(-18)"><g clip-path="url(#hpback)"><ellipse rx="173.2" ry="29.5" fill="none" stroke="url(#hpringg)" stroke-width="0.98" opacity="0.35"/><ellipse rx="189.1" ry="32.1" fill="none" stroke="url(#hpringg)" stroke-width="2.60" opacity="0.55"/><ellipse rx="205.0" ry="34.8" fill="none" stroke="url(#hpringg)" stroke-width="0.81" opacity="0.3"/><ellipse rx="217.2" ry="36.9" fill="none" stroke="url(#hpringg)" stroke-width="4.07" opacity="0.42"/><ellipse rx="237.9" ry="40.4" fill="none" stroke="url(#hpringg)" stroke-width="0.65" opacity="0.25"/><ellipse rx="253.8" ry="43.1" fill="none" stroke="url(#hpringg)" stroke-width="1.63" opacity="0.3"/></g></g>
 <g clip-path="url(#hppc)">
-  <rect x="792" y="-57" width="586" height="586" filter="url(#hpsurf)" transform="rotate(-18 1085 236)"/>
-  <rect x="792" y="-57" width="586" height="586" filter="url(#hpstorm)" opacity=".18" transform="rotate(-18 1085 236)"/>
+  <g transform="rotate(-18 1085 236)"><g>
+  <rect x="792" y="-57" width="586" height="586" filter="url(#hpsurf)"/>
+  <rect x="792" y="-57" width="586" height="586" filter="url(#hpstorm)" opacity=".18"/>
+  </g></g>
   <circle cx="1085" cy="236" r="122" fill="#4338CA" opacity=".28" style="mix-blend-mode:color"/>
   <circle cx="1085" cy="236" r="122" fill="url(#hpshade)"/>
 </g>
 <circle cx="1085" cy="236" r="121" fill="none" stroke="url(#hprim)" stroke-width="6.1" filter="url(#hpsoft)"/>
 <circle cx="1085" cy="236" r="121.5" fill="none" stroke="url(#hprim)" stroke-width="1" opacity=".8"/>
 <g transform="translate(1085 236) rotate(-18)"><g clip-path="url(#hpfront)"><ellipse rx="173.2" ry="29.5" fill="none" stroke="url(#hpringg)" stroke-width="0.98" opacity="0.35"/><ellipse rx="189.1" ry="32.1" fill="none" stroke="url(#hpringg)" stroke-width="2.60" opacity="0.55"/><ellipse rx="205.0" ry="34.8" fill="none" stroke="url(#hpringg)" stroke-width="0.81" opacity="0.3"/><ellipse rx="217.2" ry="36.9" fill="none" stroke="url(#hpringg)" stroke-width="4.07" opacity="0.42"/><ellipse rx="237.9" ry="40.4" fill="none" stroke="url(#hpringg)" stroke-width="0.65" opacity="0.25"/><ellipse rx="253.8" ry="43.1" fill="none" stroke="url(#hpringg)" stroke-width="1.63" opacity="0.3"/></g></g>
+
 
 <rect width="896" height="380" fill="url(#hshadow)"/>
 <g class="meteor" style="animation-delay:2.0s"><line x1="760" y1="60" x2="880" y2="10" stroke="url(#htrail)" stroke-width="1.2" stroke-linecap="round"/><circle cx="760" cy="60" r="1.4" fill="#fff"/></g>

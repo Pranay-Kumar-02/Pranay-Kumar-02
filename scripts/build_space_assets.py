@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import cards  # noqa: E402
 import scenes  # noqa: E402
 import space_scene as sc  # noqa: E402
 
@@ -208,7 +209,44 @@ def main() -> None:
     (OUT / "footer.svg").write_text(
         scenes.footer("Thanks for stopping by · Let's build something intelligent and secure"), encoding="utf-8"
     )
-    print(f"Wrote {len(repos)} planets to {OUT}")
+    order = list(cards.PROJECTS)  # curated order first, then any new repository by stars
+    ordered = sorted(repos, key=lambda r: (order.index(r["name"]) if r["name"] in order else len(order),
+                                           -r["stargazers_count"], r["name"]))
+    max_stars = max((r["stargazers_count"] for r in ordered), default=0)
+    for old in OUT.glob("project-*.svg"):
+        old.unlink()
+    for i, repo in enumerate(ordered):
+        (OUT / f"project-{i + 1:02d}.svg").write_text(cards.project_card(repo, i, len(ordered), max_stars), encoding="utf-8")
+    (OUT / "projects.json").write_text(
+        json.dumps([{"file": f"project-{i + 1:02d}.svg", "name": r["name"], "url": r["html_url"],
+                     "title": (cards.PROJECTS.get(r["name"]) or {}).get("title", r["name"])} for i, r in enumerate(ordered)],
+                   indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    readme = OUT.parent / "README.md"
+    if readme.exists():
+        text = readme.read_text(encoding="utf-8")
+        start, end = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
+        if start in text and end in text:
+            links = "\n".join(
+                f'<a href="{r["html_url"]}"><img src="./assets/project-{i + 1:02d}.svg" width="100%" '
+                f'alt="{escape((cards.PROJECTS.get(r["name"]) or {}).get("title", r["name"]))}" /></a>'
+                for i, r in enumerate(ordered)
+            )
+            head, rest = text.split(start, 1)
+            text = f'{head}{start}\n<div align="center">\n{links}\n</div>\n{end}{rest.split(end, 1)[1]}'
+            readme.write_text(text, encoding="utf-8", newline="\n")
+
+    prs: dict[str, list[dict]] = {}
+    found = api(f"/search/issues?q=author:{USER}+type:pr+-user:{USER}&per_page=100")
+    for item in found["items"]:
+        repo = item["repository_url"].split("/repos/", 1)[1]
+        prs.setdefault(repo, []).append(
+            {"state": item["state"], "merged": bool((item.get("pull_request") or {}).get("merged_at")), "title": item["title"]}
+        )
+    (OUT / "missions.svg").write_text(cards.missions_panel(prs), encoding="utf-8")
+    print(f"Wrote {len(repos)} planets, {len(ordered)} project cards and {sum(map(len, prs.values()))} PRs to {OUT}")
 
 
 if __name__ == "__main__":

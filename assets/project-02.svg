@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Textora Engine: Video to clean, reproducible AI datasets">
+<title>Textora Engine</title>
+<style>
+  .tw{animation:tw 5s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
+  .meteor{animation:meteor 14s cubic-bezier(.3,.1,.6,1) infinite;opacity:0}
+  @keyframes meteor{0%,82%{opacity:0;transform:translate(0,0)}84%{opacity:1}92%{opacity:0;transform:translate(-360px,150px)}100%{opacity:0}}
+  .flow{stroke-dasharray:3 8;animation:flow 7s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-110}}
+  .breathe{animation:breathe 6s ease-in-out infinite}
+  @keyframes breathe{0%,100%{opacity:.7}50%{opacity:1}}
+  text{font-family:'Segoe UI Variable Display','Segoe UI','SF Pro Display','Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono','SF Mono','Cascadia Code',Consolas,'Courier New',monospace}
+</style>
+<defs>
+<clipPath id="c1frame"><rect width="1000" height="280" rx="18"/></clipPath>
+<radialGradient id="c1bg" cx="28%" cy="18%" r="110%">
+  <stop offset="0" stop-color="#0F0C29"/><stop offset=".45" stop-color="#08071A"/><stop offset="1" stop-color="#020209"/>
+</radialGradient>
+<linearGradient id="c1bandg" x1="0.0" y1="0.0" x2="1.0" y2="1.0">
+  <stop offset="0" stop-color="#000"/><stop offset=".28" stop-color="#3a3a3a"/><stop offset=".5" stop-color="#fff"/>
+  <stop offset=".72" stop-color="#3a3a3a"/><stop offset="1" stop-color="#000"/>
+</linearGradient>
+<mask id="c1band" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="280"><rect width="1000" height="280" fill="url(#c1bandg)"/></mask>
+<filter id="c1nA" x="0" y="0" width="1000" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.0028 0.0052" numOctaves="5" seed="36"/><feColorMatrix type="matrix" values="0 0 0 0 0.42 0 0 0 0 0.2 0 0 0 0 0.86 2.4 0 0 0 -1.02"/></filter>
+<filter id="c1nB" x="0" y="0" width="1000" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.0036 0.0042" numOctaves="5" seed="45"/><feColorMatrix type="matrix" values="0 0 0 0 0.16 0 0 0 0 0.34 0 0 0 0 0.92 2.2 0 0 0 -0.98"/></filter>
+<filter id="c1nC" x="0" y="0" width="1000" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="5" seed="57"/><feColorMatrix type="matrix" values="0 0 0 0 0.93 0 0 0 0 0.33 0 0 0 0 0.66 2.8 0 0 0 -1.55"/></filter>
+<filter id="c1nD" x="0" y="0" width="1000" height="280" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="3" seed="69"/><feColorMatrix type="matrix" values="0 0 0 0 0.85 0 0 0 0 0.8 0 0 0 0 1.0 3.0 0 0 0 -1.72"/></filter>
+<filter id="c1dust" x="0" y="0" width="1000" height="280" filterUnits="userSpaceOnUse">
+  <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="38"/>
+  <feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 34 0 0 0 -25.6"/>
+</filter>
+<radialGradient id="c1vig" cx="50%" cy="50%" r="72%">
+  <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/>
+</radialGradient>
+<radialGradient id="c1halo"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".25" stop-color="#C7D2FE" stop-opacity=".35"/><stop offset="1" stop-color="#C7D2FE" stop-opacity="0"/></radialGradient>
+<linearGradient id="c1spkH"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="c1spkV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="c1trail" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#C7D2FE" stop-opacity=".6"/><stop offset="1" stop-color="#C7D2FE" stop-opacity="0"/></linearGradient>
+
+<clipPath id="c1ppc"><circle cx="840" cy="140" r="72"/></clipPath>
+<filter id="c1psurf" x="631" y="36" width="418" height="209" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.00764 0.12500" numOctaves="4" seed="5"/>
+  <feColorMatrix type="matrix" values="0.3 0 0 0 0.06 0.5 0 0 0 0.1 0.85 0 0 0 0.22 0 0 0 0 1"/>
+</filter>
+<filter id="c1pstorm" x="631" y="36" width="418" height="209" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.02222 0.09722" numOctaves="3" seed="10"/>
+  <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
+</filter>
+<radialGradient id="c1pshade" cx="807.6" cy="104.0" r="126.0" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
+  <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
+</radialGradient>
+<linearGradient id="c1prim" x1="768" y1="68" x2="883.2" y2="183.2" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
+  <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="c1phaze" cx="840" cy="140" r="97.2" gradientUnits="userSpaceOnUse">
+  <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
+  <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+</radialGradient>
+<filter id="c1psoft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.52"/></filter>
+<clipPath id="c1pback"><rect x="-216" y="-216" width="432" height="216"/></clipPath>
+<clipPath id="c1pfront"><rect x="-216" y="0" width="432" height="216"/></clipPath>
+<linearGradient id="c1pringg" x1="-151.20000000000002" y1="0" x2="151.20000000000002" y2="0" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
+</linearGradient>
+<style>@keyframes c1pspin{from{transform:translateX(88px)}to{transform:translateX(-88px)}}</style>
+<radialGradient id="c1mmg" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#F8FAFC"/><stop offset=".55" stop-color="#94A3B8"/><stop offset="1" stop-color="#1E293B"/></radialGradient>
+<clipPath id="c1mmfront"><rect x="-233" y="0" width="467" height="143"/></clipPath>
+
+<linearGradient id="c1title" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
+<linearGradient id="c1shadow" x1="1" x2="0"><stop offset=".25" stop-color="#020209" stop-opacity="0"/><stop offset=".55" stop-color="#020209" stop-opacity=".45"/><stop offset="1" stop-color="#020209" stop-opacity=".6"/></linearGradient>
+</defs>
+<g clip-path="url(#c1frame)">
+
+<rect width="1000" height="280" fill="url(#c1bg)"/>
+<g mask="url(#c1band)">
+  <rect width="1000" height="280" filter="url(#c1nA)" opacity=".85"/>
+  <rect width="1000" height="280" filter="url(#c1nB)" opacity=".7"/>
+  <rect width="1000" height="280" filter="url(#c1nC)" opacity=".55"/>
+  <rect width="1000" height="280" filter="url(#c1nD)" opacity=".35"/>
+  <rect width="1000" height="280" filter="url(#c1dust)" opacity=".9"/>
+</g>
+<rect width="1000" height="280" filter="url(#c1dust)" opacity=".18"/>
+<circle cx="328.7" cy="275.3" r="1.15" fill="#FFFFFF" opacity="0.90"/>
+<circle cx="0.4" cy="175.6" r="0.45" fill="#FFFFFF" opacity="0.51"/>
+<circle cx="560.1" cy="152.0" r="0.8" fill="#E0E7FF" opacity="0.59"/>
+<circle cx="345.5" cy="225.7" r="0.45" fill="#E0E7FF" opacity="0.59"/>
+<circle cx="701.6" cy="57.0" r="0.55" fill="#FFFFFF" opacity="0.46"/>
+<circle cx="713.3" cy="153.8" r="0.35" fill="#E0E7FF" opacity="0.71"/>
+<circle cx="138.6" cy="246.4" r="0.65" fill="#FCE7F3" opacity="0.89"/>
+<circle cx="494.6" cy="260.2" r="1.15" fill="#FFFFFF" opacity="0.91"/>
+<circle cx="626.7" cy="129.5" r="0.8" fill="#FFFFFF" opacity="0.53"/>
+<circle class="tw" style="animation-delay:1.20s" cx="846.1" cy="84.5" r="0.8" fill="#FFFFFF" opacity="0.45"/>
+<circle cx="433.8" cy="199.9" r="0.35" fill="#FFFFFF" opacity="0.72"/>
+<circle cx="536.3" cy="263.0" r="0.55" fill="#FFFFFF" opacity="0.40"/>
+<circle cx="223.7" cy="202.8" r="0.45" fill="#FFFFFF" opacity="0.81"/>
+<circle cx="540.3" cy="24.0" r="1.15" fill="#FFFFFF" opacity="0.52"/>
+<circle cx="540.3" cy="193.5" r="0.35" fill="#FFFFFF" opacity="0.53"/>
+<circle cx="375.3" cy="32.9" r="0.65" fill="#FCE7F3" opacity="0.58"/>
+<circle class="tw" style="animation-delay:3.75s" cx="877.1" cy="56.1" r="0.55" fill="#FFFFFF" opacity="0.62"/>
+<circle class="tw" style="animation-delay:0.86s" cx="126.1" cy="191.1" r="0.55" fill="#FFFFFF" opacity="0.68"/>
+<circle class="tw" style="animation-delay:1.81s" cx="651.3" cy="91.5" r="0.65" fill="#FFFFFF" opacity="0.50"/>
+<circle cx="357.8" cy="31.0" r="0.8" fill="#E0E7FF" opacity="0.60"/>
+<circle cx="897.4" cy="43.8" r="0.8" fill="#DBEAFE" opacity="0.92"/>
+<circle class="tw" style="animation-delay:3.03s" cx="760.6" cy="99.5" r="0.45" fill="#DBEAFE" opacity="0.75"/>
+<circle cx="250.8" cy="20.0" r="0.95" fill="#FEF3C7" opacity="0.75"/>
+<circle class="tw" style="animation-delay:2.55s" cx="115.7" cy="27.4" r="0.8" fill="#E0E7FF" opacity="0.67"/>
+<circle cx="64.1" cy="113.6" r="0.95" fill="#DBEAFE" opacity="0.74"/>
+<circle cx="495.8" cy="204.6" r="1.15" fill="#FEF3C7" opacity="0.75"/>
+<circle cx="234.5" cy="202.1" r="0.45" fill="#E0E7FF" opacity="0.58"/>
+<circle cx="281.0" cy="39.5" r="0.35" fill="#E0E7FF" opacity="0.80"/>
+<circle cx="372.4" cy="197.1" r="0.35" fill="#DBEAFE" opacity="0.60"/>
+<circle cx="861.5" cy="264.5" r="0.95" fill="#FEF3C7" opacity="0.54"/>
+<circle cx="511.8" cy="194.8" r="0.45" fill="#E0E7FF" opacity="0.90"/>
+<circle cx="858.9" cy="106.1" r="0.35" fill="#FFFFFF" opacity="0.79"/>
+<circle cx="219.8" cy="209.9" r="0.55" fill="#E0E7FF" opacity="0.53"/>
+<circle cx="948.9" cy="141.8" r="0.35" fill="#FCE7F3" opacity="0.53"/>
+<circle class="tw" style="animation-delay:2.99s" cx="151.6" cy="24.0" r="0.8" fill="#FFFFFF" opacity="0.68"/>
+<circle cx="179.5" cy="128.2" r="0.95" fill="#FCE7F3" opacity="0.87"/>
+<circle class="tw" style="animation-delay:2.66s" cx="977.8" cy="95.0" r="0.45" fill="#DBEAFE" opacity="0.84"/>
+<circle cx="590.1" cy="116.1" r="1.15" fill="#FEF3C7" opacity="0.55"/>
+<circle cx="99.4" cy="105.1" r="0.55" fill="#DBEAFE" opacity="0.46"/>
+<circle cx="109.1" cy="125.2" r="0.55" fill="#FEF3C7" opacity="0.67"/>
+<circle cx="123.2" cy="187.1" r="1.15" fill="#FFFFFF" opacity="0.77"/>
+<circle cx="81.5" cy="201.9" r="0.8" fill="#FFFFFF" opacity="0.92"/>
+<circle cx="108.1" cy="78.8" r="0.55" fill="#FEF3C7" opacity="0.81"/>
+<circle cx="220.4" cy="123.5" r="0.35" fill="#FFFFFF" opacity="0.78"/>
+<circle cx="121.7" cy="69.6" r="0.35" fill="#FFFFFF" opacity="0.63"/>
+<circle cx="718.7" cy="141.2" r="0.8" fill="#FFFFFF" opacity="0.92"/>
+<circle cx="821.7" cy="6.0" r="0.55" fill="#FFFFFF" opacity="0.50"/>
+<circle cx="750.0" cy="113.2" r="1.15" fill="#FFFFFF" opacity="0.82"/>
+<circle cx="66.1" cy="23.9" r="0.65" fill="#FFFFFF" opacity="0.64"/>
+<circle cx="795.4" cy="172.7" r="0.45" fill="#FEF3C7" opacity="0.41"/>
+<circle cx="114.0" cy="45.0" r="0.65" fill="#DBEAFE" opacity="0.90"/>
+<circle cx="343.1" cy="269.0" r="0.55" fill="#FFFFFF" opacity="0.42"/>
+<circle class="tw" style="animation-delay:3.55s" cx="25.4" cy="215.9" r="0.8" fill="#FFFFFF" opacity="0.94"/>
+<circle cx="10.1" cy="6.2" r="0.95" fill="#FFFFFF" opacity="0.59"/>
+<circle class="tw" style="animation-delay:4.52s" cx="133.6" cy="183.2" r="0.65" fill="#FEF3C7" opacity="0.65"/>
+<circle cx="14.5" cy="147.9" r="0.35" fill="#FCE7F3" opacity="0.84"/>
+<circle cx="882.4" cy="204.7" r="0.55" fill="#FEF3C7" opacity="0.85"/>
+<circle cx="594.5" cy="133.6" r="0.55" fill="#FFFFFF" opacity="0.47"/>
+<circle cx="367.0" cy="98.7" r="0.35" fill="#FFFFFF" opacity="0.94"/>
+<circle cx="696.0" cy="98.4" r="0.8" fill="#FCE7F3" opacity="0.80"/>
+<circle cx="589.5" cy="254.7" r="0.45" fill="#FCE7F3" opacity="0.91"/>
+<circle cx="834.8" cy="73.2" r="0.65" fill="#E0E7FF" opacity="0.89"/>
+<circle cx="365.9" cy="96.7" r="0.65" fill="#DBEAFE" opacity="0.74"/>
+<circle cx="541.2" cy="62.0" r="0.55" fill="#DBEAFE" opacity="0.76"/>
+<circle cx="635.8" cy="241.6" r="0.55" fill="#FFFFFF" opacity="0.68"/>
+<circle cx="905.6" cy="228.2" r="0.55" fill="#FFFFFF" opacity="0.94"/>
+<circle cx="5.9" cy="213.1" r="0.8" fill="#DBEAFE" opacity="0.74"/>
+<circle cx="108.3" cy="132.4" r="0.55" fill="#E0E7FF" opacity="0.57"/>
+<circle cx="825.7" cy="124.4" r="0.35" fill="#FFFFFF" opacity="0.89"/>
+<circle cx="513.5" cy="205.6" r="0.8" fill="#FFFFFF" opacity="0.49"/>
+<circle cx="570.4" cy="192.6" r="0.45" fill="#FEF3C7" opacity="0.67"/>
+<circle class="tw" style="animation-delay:1.94s" cx="477.2" cy="243.5" r="0.65" fill="#FFFFFF" opacity="0.82"/>
+<circle cx="413.2" cy="274.6" r="1.15" fill="#E0E7FF" opacity="0.89"/>
+<circle cx="474.2" cy="110.7" r="0.35" fill="#DBEAFE" opacity="0.55"/>
+<circle cx="734.1" cy="3.7" r="0.45" fill="#E0E7FF" opacity="0.45"/>
+<g class="tw" style="animation-delay:0.37s" transform="translate(915.8 212.6)"><circle r="9.4" fill="url(#c1halo)"/><rect x="-15.6" y="-0.36" width="31.2" height="0.73" fill="url(#c1spkH)"/><rect x="-0.36" y="-15.6" width="0.73" height="31.2" fill="url(#c1spkV)"/><circle r="1.35" fill="#fff"/></g>
+<g class="tw" style="animation-delay:3.22s" transform="translate(713.0 234.3)"><circle r="10.8" fill="url(#c1halo)"/><rect x="-18.0" y="-0.42" width="36.0" height="0.84" fill="url(#c1spkH)"/><rect x="-0.42" y="-18.0" width="0.84" height="36.0" fill="url(#c1spkV)"/><circle r="1.56" fill="#fff"/></g>
+<g class="tw" style="animation-delay:1.69s" transform="translate(566.6 176.5)"><circle r="7.8" fill="url(#c1halo)"/><rect x="-13.0" y="-0.30" width="26.1" height="0.61" fill="url(#c1spkH)"/><rect x="-0.30" y="-13.0" width="0.61" height="26.1" fill="url(#c1spkV)"/><circle r="1.13" fill="#fff"/></g>
+
+<rect width="1000" height="280" fill="url(#c1shadow)"/>
+
+<circle cx="840" cy="140" r="97.2" fill="url(#c1phaze)"/>
+<g transform="translate(840 140) rotate(-14)"><ellipse rx="116.6" ry="30.2" fill="none" stroke="#C7D2FE" stroke-opacity=".16" stroke-dasharray="2 5"/></g><g transform="translate(840 140) rotate(-14)"><g><circle r="5.5" fill="url(#c1mmg)"><animateMotion dur="18s" begin="-1s" repeatCount="indefinite" path="M116.6,0 A116.6,30.2 0 1,1 -116.6,0 A116.6,30.2 0 1,1 116.6,0"/></circle></g></g>
+
+<g clip-path="url(#c1ppc)">
+  <g transform="rotate(-9 840 140)"><g style="animation:c1pspin 76s ease-in-out infinite alternate">
+  <rect x="631" y="36" width="418" height="209" filter="url(#c1psurf)"/>
+  <rect x="631" y="36" width="418" height="209" filter="url(#c1pstorm)" opacity=".18"/>
+  </g></g>
+  
+  <circle cx="840" cy="140" r="72" fill="url(#c1pshade)"/>
+</g>
+<circle cx="840" cy="140" r="71" fill="none" stroke="url(#c1prim)" stroke-width="3.6" filter="url(#c1psoft)"/>
+<circle cx="840" cy="140" r="71.5" fill="none" stroke="url(#c1prim)" stroke-width="1" opacity=".8"/>
+
+<g transform="translate(840 140) rotate(-14)"><g clip-path="url(#c1mmfront)"><circle r="5.5" fill="url(#c1mmg)"><animateMotion dur="18s" begin="-1s" repeatCount="indefinite" path="M116.6,0 A116.6,30.2 0 1,1 -116.6,0 A116.6,30.2 0 1,1 116.6,0"/></circle></g></g>
+
+<g class="meteor" style="animation-delay:4.7s"><line x1="520" y1="40" x2="640" y2="-10" stroke="url(#c1trail)" stroke-width="1.2" stroke-linecap="round"/><circle cx="520" cy="40" r="1.4" fill="#fff"/></g>
+<rect width="1000" height="280" fill="url(#c1vig)"/>
+<text x="70" y="48" class="mono" font-size="11" letter-spacing="3.2" fill="#8B92C9">PLANET 02 / 09   ·   PYTHON</text>
+<text x="690" y="48" text-anchor="end" class="mono" font-size="12" fill="#FCD34D" letter-spacing="1">★ 2</text>
+<text x="68" y="88" font-size="30" font-weight="700" letter-spacing="-.3" fill="url(#c1title)">Textora Engine</text>
+<text x="70" y="113" font-size="15" fill="#5B8FD6" opacity=".95">Video to clean, reproducible AI datasets</text>
+<text x="86" y="140" font-size="14" fill="#CBD5F5">Caption-first ingestion with a faster-whisper fallback and quality gates</text><path d="M73,135 l2.2,-5 l2.2,5 l-2.2,5z" fill="#5B8FD6" opacity=".9"/><text x="86" y="164" font-size="14" fill="#CBD5F5">Durable SQLite-WAL job queue, lineage manifests, dataset versioning, RAG chunker</text><path d="M73,159 l2.2,-5 l2.2,5 l-2.2,5z" fill="#5B8FD6" opacity=".9"/><text x="86" y="188" font-size="14" fill="#CBD5F5">SSRF-hardened, 97 automated tests, CLI + REST API + Python SDK</text><path d="M73,183 l2.2,-5 l2.2,5 l-2.2,5z" fill="#5B8FD6" opacity=".9"/>
+<style>@keyframes c1draw{0%{stroke-dashoffset:565}35%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-565}}</style><polyline points="78.0,239.0 218.3,223.0 358.6,239.0 498.9,223.0 639.2,239.0" fill="none" stroke="#A5B4FC" stroke-opacity=".55" stroke-width="1" stroke-dasharray="565" style="animation:c1draw 9s ease-in-out infinite"/><circle cx="78.0" cy="239.0" r="6" fill="url(#c1halo)"/><circle class="tw" style="animation-delay:0.0s" cx="78.0" cy="239.0" r="2" fill="#fff"/><text x="78.0" y="258.0" text-anchor="middle" class="mono" font-size="11" fill="#C7D2FE" letter-spacing=".5">Python</text><circle cx="218.3" cy="223.0" r="6" fill="url(#c1halo)"/><circle class="tw" style="animation-delay:0.6s" cx="218.3" cy="223.0" r="2" fill="#fff"/><text x="218.3" y="212.0" text-anchor="middle" class="mono" font-size="11" fill="#C7D2FE" letter-spacing=".5">FastAPI</text><circle cx="358.6" cy="239.0" r="6" fill="url(#c1halo)"/><circle class="tw" style="animation-delay:1.2s" cx="358.6" cy="239.0" r="2" fill="#fff"/><text x="358.6" y="258.0" text-anchor="middle" class="mono" font-size="11" fill="#C7D2FE" letter-spacing=".5">Whisper</text><circle cx="498.9" cy="223.0" r="6" fill="url(#c1halo)"/><circle class="tw" style="animation-delay:1.8s" cx="498.9" cy="223.0" r="2" fill="#fff"/><text x="498.9" y="212.0" text-anchor="middle" class="mono" font-size="11" fill="#C7D2FE" letter-spacing=".5">FFmpeg</text><circle cx="639.2" cy="239.0" r="6" fill="url(#c1halo)"/><circle class="tw" style="animation-delay:2.4s" cx="639.2" cy="239.0" r="2" fill="#fff"/><text x="639.2" y="258.0" text-anchor="middle" class="mono" font-size="11" fill="#C7D2FE" letter-spacing=".5">Docker</text>
+</g>
+<rect x=".5" y=".5" width="999" height="279" rx="18" fill="none" stroke="#C7D2FE" stroke-opacity=".12"/>
+</svg>

@@ -133,22 +133,27 @@ def frame(w: int, h: int, radius: int = 20) -> str:
 
 def planet(p: str, cx: float, cy: float, r: float, tilt: float = -16, seed: int = 3,
            palette: tuple[float, float, float, float, float, float] = (0.62, 0.02, 0.52, 0.02, 0.78, 0.12),
-           rings: bool = True, tint: str | None = "#4338CA") -> tuple[str, str]:
+           rings: bool = True, tint: str | None = "#4338CA", spin: float | None = None,
+           behind: str = "", front: str = "") -> tuple[str, str]:
     """A lit gas giant: banded procedural surface, terminator shading, atmosphere and rings.
 
     palette = (r_gain, r_bias, g_gain, g_bias, b_gain, b_bias) applied to the noise.
     """
     rg, rb, gg, gb, bg, bb = palette
-    pad = r * 2.4
+    pad = r * (1.45 if spin else 2.4)
     fx, fy, fw, fh = cx - pad, cy - pad, 2 * pad, 2 * pad
+    if spin:  # a wider strip of surface that drifts sideways, so the planet appears to turn
+        sx, sw = fx - fw * 0.5, fw * 2
+    else:
+        sx, sw = fx, fw
     ring_rx = (1.42, 1.55, 1.68, 1.78, 1.95, 2.08)
     defs = f"""
 <clipPath id="{p}pc"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>
-<filter id="{p}surf" x="{fx:.0f}" y="{fy:.0f}" width="{fw:.0f}" height="{fh:.0f}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="{0.55 / r:.5f} {9.0 / r:.5f}" numOctaves="5" seed="{seed}"/>
+<filter id="{p}surf" x="{sx:.0f}" y="{fy:.0f}" width="{sw:.0f}" height="{fh:.0f}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="{0.55 / r:.5f} {9.0 / r:.5f}" numOctaves="{4 if spin else 5}" seed="{seed}"/>
   <feColorMatrix type="matrix" values="{rg} 0 0 0 {rb} {gg} 0 0 0 {gb} {bg} 0 0 0 {bb} 0 0 0 0 1"/>
 </filter>
-<filter id="{p}storm" x="{fx:.0f}" y="{fy:.0f}" width="{fw:.0f}" height="{fh:.0f}" filterUnits="userSpaceOnUse">
+<filter id="{p}storm" x="{sx:.0f}" y="{fy:.0f}" width="{sw:.0f}" height="{fh:.0f}" filterUnits="userSpaceOnUse">
   <feTurbulence type="turbulence" baseFrequency="{1.6 / r:.5f} {7.0 / r:.5f}" numOctaves="3" seed="{seed + 5}"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
@@ -189,20 +194,50 @@ def planet(p: str, cx: float, cy: float, r: float, tilt: float = -16, seed: int 
         parts.append("</g></g>")
         return "".join(parts)
 
+    spin_attr = ""
+    if spin:
+        drift = fw * 0.42
+        defs += (f"<style>@keyframes {p}spin{{from{{transform:translateX({drift:.0f}px)}}"
+                 f"to{{transform:translateX({-drift:.0f}px)}}}}</style>")
+        spin_attr = f' style="animation:{p}spin {spin}s ease-in-out infinite alternate"'
     body = f"""
 <circle cx="{cx}" cy="{cy}" r="{r * 1.35}" fill="url(#{p}haze)"/>
+{behind}
 {ring_layer("back")}
 <g clip-path="url(#{p}pc)">
-  <rect x="{fx:.0f}" y="{fy:.0f}" width="{fw:.0f}" height="{fh:.0f}" filter="url(#{p}surf)" transform="rotate({tilt} {cx} {cy})"/>
-  <rect x="{fx:.0f}" y="{fy:.0f}" width="{fw:.0f}" height="{fh:.0f}" filter="url(#{p}storm)" opacity=".18" transform="rotate({tilt} {cx} {cy})"/>
+  <g transform="rotate({tilt} {cx} {cy})"><g{spin_attr}>
+  <rect x="{sx:.0f}" y="{fy:.0f}" width="{sw:.0f}" height="{fh:.0f}" filter="url(#{p}surf)"/>
+  <rect x="{sx:.0f}" y="{fy:.0f}" width="{sw:.0f}" height="{fh:.0f}" filter="url(#{p}storm)" opacity=".18"/>
+  </g></g>
   {f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{tint}" opacity=".28" style="mix-blend-mode:color"/>' if tint else ""}
   <circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#{p}shade)"/>
 </g>
 <circle cx="{cx}" cy="{cy}" r="{r - 1}" fill="none" stroke="url(#{p}rim)" stroke-width="{r * 0.05:.1f}" filter="url(#{p}soft)"/>
 <circle cx="{cx}" cy="{cy}" r="{r - 0.5}" fill="none" stroke="url(#{p}rim)" stroke-width="1" opacity=".8"/>
 {ring_layer("front")}
+{front}
 """
     return defs, body
+
+
+def orbiting_moon(p: str, cx: float, cy: float, rx: float, ry: float, tilt: float, r: float,
+                  period: float, begin: float = 0.0) -> tuple[str, str, str]:
+    """A small moon on a tilted elliptical orbit: (defs, behind-planet layer, in-front layer)."""
+    path = f"M{rx:.1f},0 A{rx:.1f},{ry:.1f} 0 1,1 {-rx:.1f},0 A{rx:.1f},{ry:.1f} 0 1,1 {rx:.1f},0"
+    defs = f"""
+<radialGradient id="{p}mg" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#F8FAFC"/><stop offset=".55" stop-color="#94A3B8"/><stop offset="1" stop-color="#1E293B"/></radialGradient>
+<clipPath id="{p}mfront"><rect x="{-rx * 2:.0f}" y="0" width="{rx * 4:.0f}" height="{ry * 4 + r * 4:.0f}"/></clipPath>
+"""
+
+    def body(clip: str) -> str:
+        motion = (f'<animateMotion dur="{period}s" begin="{begin}s" repeatCount="indefinite" '
+                  f'path="{path}"/>')
+        return (f'<g transform="translate({cx} {cy}) rotate({tilt})"><g{clip}>'
+                f'<circle r="{r}" fill="url(#{p}mg)">{motion}</circle></g></g>')
+
+    orbit = (f'<g transform="translate({cx} {cy}) rotate({tilt})"><ellipse rx="{rx:.1f}" ry="{ry:.1f}" fill="none" '
+             f'stroke="#C7D2FE" stroke-opacity=".16" stroke-dasharray="2 5"/></g>')
+    return defs, orbit + body(""), body(f' clip-path="url(#{p}mfront)"')
 
 
 def moon(p: str, cx: float, cy: float, r: float, seed: int = 9) -> tuple[str, str]:
