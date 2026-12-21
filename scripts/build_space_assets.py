@@ -1,7 +1,7 @@
 """Build the space-themed SVGs for the profile README.
 
-Writes assets/galaxy-map.svg (repos as planets, sized by stars, linked when they share a
-language or a topic), assets/header.svg and assets/footer.svg. Standard library only.
+Writes assets/galaxy-map.svg (repos as planets around the owner, sized by stars, linked when
+they share a language or a topic), assets/header.svg and assets/footer.svg. Standard library only.
 
     python scripts/build_space_assets.py [username]
 
@@ -14,23 +14,28 @@ import base64
 import json
 import math
 import os
-import random
 import sys
 import urllib.request
 from html import escape
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import scenes  # noqa: E402
+import space_scene as sc  # noqa: E402
+
 USER = sys.argv[1] if len(sys.argv) > 1 else "Pranay-Kumar-02"
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
-LANG_COLORS = {
-    "Python": ("#3572A5", "#7FB2E5", "PY"),
-    "JavaScript": ("#C9A400", "#F7E36B", "JS"),
-    "TypeScript": ("#2F74C0", "#7FB0EA", "TS"),
-    "HTML": ("#C2410C", "#F59E6B", "</>"),
-    "C#": ("#178600", "#6CCF5A", "C#"),
+# Language -> (legend colour, surface palette for space_scene.planet)
+LANGUAGES = {
+    "Python": ("#5B8FD6", (0.30, 0.06, 0.50, 0.10, 0.85, 0.22)),
+    "JavaScript": ("#E8C547", (0.95, 0.16, 0.72, 0.08, 0.32, 0.03)),
+    "TypeScript": ("#3FA4E8", (0.22, 0.04, 0.62, 0.14, 0.92, 0.26)),
+    "HTML": ("#E8784A", (0.95, 0.16, 0.48, 0.05, 0.30, 0.04)),
+    "C#": ("#5FBF6A", (0.30, 0.04, 0.80, 0.10, 0.40, 0.06)),
 }
-DEFAULT_LANG = ("#6D28D9", "#C4B5FD", "✦")
+OTHER = ("#A78BFA", (0.62, 0.06, 0.50, 0.04, 0.85, 0.18))
 
 
 def api(path: str) -> object:
@@ -44,87 +49,25 @@ def api(path: str) -> object:
 
 
 def avatar_data_uri(url: str) -> str:
-    with urllib.request.urlopen(f"{url}&s=160" if "?" in url else f"{url}?s=160", timeout=30) as response:
+    with urllib.request.urlopen(f"{url}&s=200" if "?" in url else f"{url}?s=200", timeout=30) as response:
         kind = response.headers.get_content_type() or "image/png"
         return f"data:{kind};base64,{base64.b64encode(response.read()).decode()}"
 
 
-def starfield(width: int, height: int, count: int, seed: int) -> str:
-    """Twinkling background stars, deterministic so the SVG only changes when the data does."""
-    rng = random.Random(seed)
-    parts = []
-    for i in range(count):
-        x, y = rng.uniform(0, width), rng.uniform(0, height)
-        r = rng.choice((0.5, 0.6, 0.8, 0.8, 1.0, 1.2, 1.6))
-        colour = rng.choice(("#FFFFFF", "#FFFFFF", "#E9D5FF", "#BFDBFE", "#FDE68A"))
-        cls = f"tw{i % 3}"
-        delay = rng.uniform(0, 4)
-        parts.append(
-            f'<circle class="{cls}" cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{colour}" '
-            f'style="animation-delay:{delay:.2f}s"/>'
-        )
-    return "\n".join(parts)
-
-
-STYLE = """
-<style>
-  .tw0{animation:tw 3.2s ease-in-out infinite}
-  .tw1{animation:tw 4.6s ease-in-out infinite}
-  .tw2{animation:tw 6.1s ease-in-out infinite}
-  @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
-  .pulse{animation:pulse 4s ease-in-out infinite}
-  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-  .shoot{animation:shoot 9s linear infinite;opacity:0}
-  .shoot.b{animation-delay:4.5s}
-  @keyframes shoot{0%{transform:translate(0,0);opacity:0}3%{opacity:1}12%{transform:translate(-420px,210px);opacity:0}100%{opacity:0}}
-  .flow{stroke-dasharray:4 7;animation:flow 6s linear infinite}
-  @keyframes flow{to{stroke-dashoffset:-110}}
-  text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
-  .mono{font-family:'JetBrains Mono',Consolas,'Courier New',monospace}
-</style>
-"""
-
-NEBULA_DEFS = """
-<radialGradient id="space" cx="50%" cy="45%" r="75%">
-  <stop offset="0" stop-color="#140B2E"/><stop offset=".55" stop-color="#0A0A1F"/><stop offset="1" stop-color="#05050F"/>
-</radialGradient>
-<radialGradient id="neb1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".55"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
-<radialGradient id="neb2"><stop offset="0" stop-color="#2563EB" stop-opacity=".45"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
-<radialGradient id="neb3"><stop offset="0" stop-color="#DB2777" stop-opacity=".35"/><stop offset="1" stop-color="#DB2777" stop-opacity="0"/></radialGradient>
-<linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-"""
-
-
-def shooting_stars(x: float, y: float) -> str:
-    return (
-        f'<g class="shoot"><line x1="{x}" y1="{y}" x2="{x + 90}" y2="{y - 45}" stroke="url(#trail)" stroke-width="1.6"/>'
-        f'<circle cx="{x}" cy="{y}" r="1.8" fill="#fff"/></g>'
-        f'<g class="shoot b"><line x1="{x - 200}" y1="{y + 30}" x2="{x - 130}" y2="{y - 5}" stroke="url(#trail)" '
-        f'stroke-width="1.3"/><circle cx="{x - 200}" cy="{y + 30}" r="1.5" fill="#fff"/></g>'
-    )
-
-
-def build_map(user: dict, repos: list[dict]) -> str:
-    width, height = 960, 800
-    cx, cy = width / 2, 440
+def build_map(avatar: str, repos: list[dict]) -> str:
+    w, h = 1000, 860
+    cx, cy = w / 2, 470
+    p = "g"
     repos = sorted(repos, key=lambda r: (-r["stargazers_count"], r["name"]))
     max_stars = max((r["stargazers_count"] for r in repos), default=1) or 1
 
     inner, outer = repos[: min(5, len(repos))], repos[5:]
+    orbits = ((inner, 190, -90, 0.84), (outer, 350, -45, 0.68))
     nodes = []
-    for ring, radius, offset, ry_scale in ((inner, 180, -90, 0.86), (outer, 335, -45, 0.70)):
+    for ring, radius, offset, squash in orbits:
         for i, repo in enumerate(ring):
-            angle = math.radians(offset + 360 * i / max(len(ring), 1))
-            size = 20 + 16 * math.sqrt(repo["stargazers_count"] / max_stars)
-            nodes.append(
-                {
-                    "repo": repo,
-                    "x": cx + radius * math.cos(angle),
-                    "y": cy + radius * ry_scale * math.sin(angle),
-                    "r": size,
-                }
-            )
+            x, y = sc.angle_point(cx, cy, radius, radius * squash, offset + 360 * i / max(len(ring), 1))
+            nodes.append({"repo": repo, "x": x, "y": y, "r": 19 + 15 * math.sqrt(repo["stargazers_count"] / max_stars)})
 
     def tags(repo: dict) -> set[str]:
         found = set(repo.get("topics") or [])
@@ -132,159 +75,116 @@ def build_map(user: dict, repos: list[dict]) -> str:
             found.add(f"lang:{repo['language']}")
         return found
 
-    links = []
-    for a in range(len(nodes)):
-        for b in range(a + 1, len(nodes)):
-            shared = tags(nodes[a]["repo"]) & tags(nodes[b]["repo"])
-            if shared:
-                links.append((nodes[a], nodes[b], len(shared)))
+    links = [
+        (a, b, len(tags(a["repo"]) & tags(b["repo"])))
+        for i, a in enumerate(nodes)
+        for b in nodes[i + 1 :]
+        if tags(a["repo"]) & tags(b["repo"])
+    ]
+
+    bg_defs, bg = sc.background(p, w, h, seed=17, band=(0, 0.15, 1, 0.85), radius=22, density=0.9)
+    defs, bodies = [bg_defs], []
+    for k, node in enumerate(nodes):
+        repo = node["repo"]
+        _, palette = LANGUAGES.get(repo.get("language"), OTHER)
+        d, b = sc.planet(
+            f"{p}{k}",
+            round(node["x"], 1),
+            round(node["y"], 1),
+            round(node["r"], 1),
+            tilt=-20 + 7 * k,
+            seed=5 + k,
+            palette=palette,
+            rings=repo["stargazers_count"] == max_stars,
+            tint=None,
+        )
+        defs.append(d)
+        bodies.append((node, b))
 
     svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" '
-        f'height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Galaxy map of {escape(USER)}\'s projects">',
-        STYLE,
+        f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{w}" height="{h}" '
+        f'viewBox="0 0 {w} {h}" role="img" aria-label="Galaxy map of {escape(USER)}\'s projects">',
+        sc.STYLE,
         "<defs>",
-        NEBULA_DEFS,
-        '<clipPath id="avatar"><circle cx="0" cy="0" r="46"/></clipPath>',
-        '<radialGradient id="sun"><stop offset="0" stop-color="#FDE68A" stop-opacity=".9"/>'
-        '<stop offset=".45" stop-color="#F59E0B" stop-opacity=".35"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>',
+        *defs,
+        f"""<clipPath id="ava"><circle cx="{cx}" cy="{cy}" r="52"/></clipPath>
+<radialGradient id="corona" cx="{cx}" cy="{cy}" r="150" gradientUnits="userSpaceOnUse">
+  <stop offset=".3" stop-color="#FDE68A" stop-opacity=".55"/><stop offset=".45" stop-color="#F59E0B" stop-opacity=".22"/>
+  <stop offset=".7" stop-color="#8B5CF6" stop-opacity=".08"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sunrim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FEF3C7"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<linearGradient id="hname" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>""",
+        "</defs>",
+        f'<g clip-path="url(#{p}frame)">',
+        bg,
+        sc.meteor(p, 880, 70, 3),
+        sc.vignette(p, w, h),
+        # Title block
+        '<text x="48" y="62" class="mono" font-size="12" letter-spacing="4.5" fill="#A5B4FC">✦  GALAXY MAP</text>',
+        '<text x="46" y="104" font-size="32" font-weight="300" letter-spacing="-.4" fill="url(#hname)">Everything I build, '
+        '<tspan font-weight="700">and how it connects</tspan></text>',
+        '<text x="48" y="134" font-size="14.5" fill="#A3A8D4">Planet size is stars. Light trails join projects that share '
+        "a language or a topic.</text>",
     ]
-    for lang, (dark, light, _) in {**LANG_COLORS, "_": DEFAULT_LANG}.items():
-        key = "lang-" + "".join(ch for ch in lang if ch.isalnum()).lower() if lang != "_" else "lang-default"
+
+    for radius, squash in ((190, 0.84), (350, 0.68)):
         svg.append(
-            f'<radialGradient id="{key}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="{light}"/>'
-            f'<stop offset=".6" stop-color="{dark}"/><stop offset="1" stop-color="#0B0B1A"/></radialGradient>'
-        )
-    svg.append("</defs>")
-
-    svg.append(f'<rect width="{width}" height="{height}" rx="18" fill="url(#space)"/>')
-    svg.append(f'<ellipse cx="{cx - 220}" cy="{cy - 60}" rx="300" ry="170" fill="url(#neb1)"/>')
-    svg.append(f'<ellipse cx="{cx + 250}" cy="{cy + 90}" rx="280" ry="160" fill="url(#neb2)"/>')
-    svg.append(f'<ellipse cx="{cx + 120}" cy="{cy - 170}" rx="200" ry="110" fill="url(#neb3)"/>')
-    svg.append(starfield(width, height, 190, seed=7))
-    svg.append(shooting_stars(width - 80, 70))
-
-    svg.append(
-        '<text x="40" y="52" class="mono" font-size="13" letter-spacing="3" fill="#A78BFA">✦ GALAXY MAP</text>'
-        '<text x="40" y="86" font-size="26" font-weight="700" fill="#F5F3FF">Everything I build, and how it connects</text>'
-        '<text x="40" y="110" font-size="14" fill="#A5A3C7">Planet size is stars. Constellation lines join projects '
-        "that share a language or a topic.</text>"
-    )
-
-    # Orbits
-    for radius, ry_scale in ((180, 0.86), (335, 0.70)):
-        svg.append(
-            f'<ellipse cx="{cx}" cy="{cy}" rx="{radius}" ry="{radius * ry_scale}" fill="none" stroke="#8B5CF6" '
-            f'stroke-opacity=".28" stroke-width="1" stroke-dasharray="2 6"/>'
+            f'<ellipse cx="{cx}" cy="{cy}" rx="{radius}" ry="{radius * squash:.1f}" fill="none" stroke="#C7D2FE" '
+            f'stroke-opacity=".14" stroke-width="1"/>'
         )
 
-    # Constellation lines
     for a, b, weight in links:
         mx, my = (a["x"] + b["x"]) / 2, (a["y"] + b["y"]) / 2
         qx, qy = mx + (cx - mx) * 0.35, my + (cy - my) * 0.35
-        opacity = min(0.18 + 0.12 * weight, 0.6)
         svg.append(
-            f'<path class="flow" d="M{a["x"]:.1f},{a["y"]:.1f} Q{qx:.1f},{qy:.1f} {b["x"]:.1f},{b["y"]:.1f}" '
-            f'fill="none" stroke="#93C5FD" stroke-opacity="{opacity:.2f}" stroke-width="1.1"/>'
+            f'<path class="flow" d="M{a["x"]:.1f},{a["y"]:.1f} Q{qx:.1f},{qy:.1f} {b["x"]:.1f},{b["y"]:.1f}" fill="none" '
+            f'stroke="#A5B4FC" stroke-opacity="{min(0.26 + 0.12 * weight, 0.65):.2f}" stroke-width="1.2"/>'
         )
 
-    # Sun: the avatar
-    svg.append(f'<circle class="pulse" cx="{cx}" cy="{cy}" r="95" fill="url(#sun)"/>')
+    # The owner as the system's star.
+    svg.append(f'<circle class="breathe" cx="{cx}" cy="{cy}" r="150" fill="url(#corona)"/>')
     svg.append(
-        f'<g transform="translate({cx},{cy})"><circle r="50" fill="#0B0B1A" stroke="#FCD34D" stroke-width="2.5" '
-        f'filter="url(#glow)"/><image href="{user["avatar"]}" xlink:href="{user["avatar"]}" x="-46" y="-46" '
-        'width="92" height="92" clip-path="url(#avatar)"/></g>'
+        f'<image href="{avatar}" xlink:href="{avatar}" x="{cx - 52}" y="{cy - 52}" width="104" height="104" '
+        f'clip-path="url(#ava)" preserveAspectRatio="xMidYMid slice"/>'
+        f'<circle cx="{cx}" cy="{cy}" r="53" fill="none" stroke="url(#sunrim)" stroke-width="2.5"/>'
+        f'<circle cx="{cx}" cy="{cy}" r="60" fill="none" stroke="#FDE68A" stroke-opacity=".25" stroke-width="1"/>'
     )
 
-    # Planets
-    for node in nodes:
+    for node, body in bodies:
         repo, x, y, r = node["repo"], node["x"], node["y"], node["r"]
-        lang = repo.get("language")
-        _, _, abbrev = LANG_COLORS.get(lang, DEFAULT_LANG)
-        key = "lang-" + "".join(ch for ch in lang if ch.isalnum()).lower() if lang in LANG_COLORS else "lang-default"
+        colour, _ = LANGUAGES.get(repo.get("language"), OTHER)
         name = repo["name"] if len(repo["name"]) <= 22 else repo["name"][:20] + "…"
-        svg.append(f'<a href="{escape(repo["html_url"])}" target="_blank"><g>')
-        svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r + 7:.1f}" fill="#A78BFA" opacity=".12"/>')
-        svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="url(#{key})" stroke="#E9D5FF" stroke-opacity=".35"/>')
-        if repo["stargazers_count"] == max_stars:
-            svg.append(
-                f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{r * 1.55:.1f}" ry="{r * 0.38:.1f}" fill="none" '
-                f'stroke="#FDE68A" stroke-opacity=".55" stroke-width="2" transform="rotate(-18 {x:.1f} {y:.1f})"/>'
-            )
+        svg.append(f'<a href="{escape(repo["html_url"])}" target="_blank"><g>{body}')
         svg.append(
-            f'<text x="{x:.1f}" y="{y + 4.5:.1f}" text-anchor="middle" font-size="{max(11, r * 0.5):.0f}" '
-            f'font-weight="800" fill="#fff" class="mono">{escape(abbrev)}</text>'
-        )
-        svg.append(
-            f'<text x="{x:.1f}" y="{y + r + 18:.1f}" text-anchor="middle" font-size="13" font-weight="600" '
-            f'fill="#F5F3FF">{escape(name)}</text>'
-            f'<text x="{x:.1f}" y="{y + r + 33:.1f}" text-anchor="middle" font-size="11" fill="#FCD34D" class="mono">'
-            f'★ {repo["stargazers_count"]}</text>'
+            f'<text x="{x:.1f}" y="{y + r + 20:.1f}" text-anchor="middle" font-size="13.5" font-weight="600" '
+            f'fill="#F1F0FF">{escape(name)}</text>'
+            f'<text x="{x:.1f}" y="{y + r + 36:.1f}" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4">'
+            f'<tspan fill="{colour}">●</tspan> {escape(repo.get("language") or "Other")}  '
+            f'<tspan fill="#FCD34D">★</tspan> {repo["stargazers_count"]}</text>'
         )
         svg.append("</g></a>")
 
-    # Legend
     counts: dict[str, int] = {}
     for node in nodes:
         lang = node["repo"].get("language") or "Other"
         counts[lang] = counts.get(lang, 0) + 1
-    lx = 40
+    lx = 48
     for lang, count in sorted(counts.items(), key=lambda kv: -kv[1]):
-        dark, light, _ = LANG_COLORS.get(lang, DEFAULT_LANG)
+        colour, _ = LANGUAGES.get(lang, OTHER)
+        label = f"{lang} · {count}"
         svg.append(
-            f'<circle cx="{lx + 6}" cy="{height - 30}" r="6" fill="{dark}" stroke="{light}"/>'
-            f'<text x="{lx + 18}" y="{height - 25.5}" font-size="13" fill="#C4B5FD" class="mono">{escape(lang)} · {count}</text>'
+            f'<circle cx="{lx + 5}" cy="{h - 36}" r="4.5" fill="{colour}"/>'
+            f'<text x="{lx + 16}" y="{h - 32}" font-size="12" class="mono" fill="#B4B8E0">{escape(label)}</text>'
         )
-        lx += 36 + 9 * len(f"{lang} · {count}")
+        lx += 34 + 7.6 * len(label)
     svg.append(
-        f'<text x="{width - 40}" y="{height - 25.5}" text-anchor="end" font-size="11" fill="#6B6990" class="mono">'
-        f"{len(nodes)} planets · {sum(n['repo']['stargazers_count'] for n in nodes)} ★</text>"
+        f'<text x="{w - 48}" y="{h - 32}" text-anchor="end" font-size="11" class="mono" fill="#5E6390" letter-spacing="1.5">'
+        f"{len(nodes)} PLANETS · {sum(n['repo']['stargazers_count'] for n in nodes)} ★</text>"
     )
+    svg.append("</g>")
+    svg.append(sc.frame(w, h, 22))
     svg.append("</svg>")
     return "\n".join(svg)
-
-
-def build_header(name: str, tagline: str) -> str:
-    width, height = 1200, 300
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(name)}">
-{STYLE}
-<defs>{NEBULA_DEFS}
-<linearGradient id="title" x1="0" x2="1"><stop offset="0" stop-color="#E9D5FF"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BFDBFE"/></linearGradient>
-<radialGradient id="planet" cx="30%" cy="30%" r="80%"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".55" stop-color="#6D28D9"/><stop offset="1" stop-color="#1E1048"/></radialGradient>
-<radialGradient id="moon" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#E0F2FE"/><stop offset="1" stop-color="#1E3A8A"/></radialGradient>
-</defs>
-<rect width="{width}" height="{height}" rx="20" fill="url(#space)"/>
-<ellipse cx="260" cy="120" rx="360" ry="150" fill="url(#neb1)"/>
-<ellipse cx="960" cy="200" rx="340" ry="140" fill="url(#neb2)"/>
-<ellipse cx="640" cy="40" rx="260" ry="90" fill="url(#neb3)"/>
-{starfield(width, height, 230, seed=11)}
-{shooting_stars(width - 120, 60)}
-<g transform="translate(1040 150)">
-  <circle r="62" fill="url(#planet)" filter="url(#glow)"/>
-  <ellipse rx="104" ry="20" fill="none" stroke="#FDE68A" stroke-opacity=".7" stroke-width="3" transform="rotate(-20)"/>
-  <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/><circle cx="0" cy="-100" r="9" fill="url(#moon)"/></g>
-</g>
-<text x="80" y="150" font-size="58" font-weight="800" fill="url(#title)" filter="url(#glow)">{escape(name)}</text>
-<text x="84" y="196" font-size="21" fill="#C4B5FD" class="mono" letter-spacing="1">{escape(tagline)}</text>
-<text x="84" y="236" font-size="14" fill="#8B88B8" class="mono" letter-spacing="4">✦ SECURING THE AI GALAXY, ONE COMMIT AT A TIME ✦</text>
-</svg>
-"""
-
-
-def build_footer() -> str:
-    width, height = 1200, 120
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="">
-{STYLE}
-<defs>{NEBULA_DEFS}
-<linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05050F" stop-opacity="0"/><stop offset="1" stop-color="#7C3AED" stop-opacity=".45"/></linearGradient>
-</defs>
-<rect width="{width}" height="{height}" rx="20" fill="url(#space)"/>
-<rect width="{width}" height="{height}" rx="20" fill="url(#horizon)"/>
-{starfield(width, height, 110, seed=23)}
-{shooting_stars(width - 200, 30)}
-<text x="{width / 2}" y="68" text-anchor="middle" font-size="15" fill="#C4B5FD" class="mono" letter-spacing="5">TO INFINITY AND BEYOND ✦ THANKS FOR VISITING</text>
-</svg>
-"""
 
 
 def main() -> None:
@@ -294,13 +194,20 @@ def main() -> None:
         for r in api(f"/users/{USER}/repos?per_page=100&type=owner")
         if not r["fork"] and not r["archived"] and r["name"].lower() != USER.lower()
     ]
-    user = {"avatar": avatar_data_uri(profile["avatar_url"])}
     OUT.mkdir(exist_ok=True)
-    (OUT / "galaxy-map.svg").write_text(build_map(user, repos), encoding="utf-8")
+    (OUT / "galaxy-map.svg").write_text(build_map(avatar_data_uri(profile["avatar_url"]), repos), encoding="utf-8")
     (OUT / "header.svg").write_text(
-        build_header(profile.get("name") or USER, "AI Engineering · Cybersecurity · Full-Stack"), encoding="utf-8"
+        scenes.header(
+            profile.get("name") or USER,
+            ["AI Engineering", "Cybersecurity", "Full-Stack"],
+            "Building AI-native security tools: LLM red teaming, threat intelligence and agentic systems.",
+            "17.38°N  78.48°E   ·   HYDERABAD, IN   ·   VIT VELLORE '28",
+        ),
+        encoding="utf-8",
     )
-    (OUT / "footer.svg").write_text(build_footer(), encoding="utf-8")
+    (OUT / "footer.svg").write_text(
+        scenes.footer("Thanks for stopping by · Let's build something intelligent and secure"), encoding="utf-8"
+    )
     print(f"Wrote {len(repos)} planets to {OUT}")
 
 

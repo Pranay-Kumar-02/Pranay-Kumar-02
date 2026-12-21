@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/build_space_assets.py]
+    paths: ["scripts/**"]
 
 permissions:
   contents: write
