@@ -317,3 +317,112 @@ def missions_panel(prs_by_repo: dict[str, list[dict]]) -> str:
 {sc.frame(w, h, 22)}
 </svg>
 """
+
+
+# Experience, newest first. Keep this honest: only what the role actually covers.
+EXPERIENCE = [
+    {
+        "org": "INFOSYS SPRINGBOARD",
+        "role": "AI Intern",
+        "when": "ONGOING",
+        "summary": "Virtual internship program in artificial intelligence and machine learning",
+        "points": [
+            "Applied AI / ML project work under Infosys Springboard mentorship",
+            "Building on Springboard coursework in AI, data science and generative models",
+        ],
+        "tech": ["Python", "Machine Learning", "Generative AI"],
+        "palette": (0.20, 0.04, 0.55, 0.12, 0.95, 0.30),
+    },
+    {
+        "org": "10X TECHNOLOGIES",
+        "role": "AI/ML, Model Training & Full-Stack Engineering Intern",
+        "when": "AUG 2026 — PRESENT",
+        "summary": "Model training, AI data pipelines and the company's web platform",
+        "points": [
+            "Model training workflows, large-scale data collection, OCR and transcription",
+            "LLM / RAG / ONNX / GGUF pipelines, incl. an in-browser Qwen WebGPU RAG chatbot",
+            "43 merged PRs to the web platform: WebGPU runtime, particle transitions, cost calculator",
+        ],
+        "tech": ["LLMs", "RAG", "OCR", "ONNX", "GGUF", "WebGPU", "React"],
+        "palette": (0.90, 0.14, 0.50, 0.06, 0.62, 0.16),
+    },
+]
+
+
+def experience_panel() -> str:
+    w = 1000
+    top = 140
+    heights = [158 + 24 * len(j["points"]) for j in EXPERIENCE]
+    starts = [top + sum(heights[:k]) for k in range(len(EXPERIENCE))]
+    h = top + sum(heights) + 4
+    p = "x"
+    bg_defs, bg = sc.background(p, w, h, seed=53, band=(0, 1, 1, 0), radius=22, density=0.85)
+    defs, rows = [bg_defs], []
+    line_x = 104
+    for i, job in enumerate(EXPERIENCE):
+        y, row_h = starts[i], heights[i]
+        pcx, pcy, pr = line_x, y + 52, 30
+        m_defs, m_back, m_front = sc.orbiting_moon(f"{p}{i}m", pcx, pcy, pr * 1.75, pr * 0.5, -16, 3.2, 11 + i * 3, -i * 2)
+        pl_defs, pl = sc.planet(f"{p}{i}p", pcx, pcy, pr, tilt=-15, seed=7 + i * 4, palette=job["palette"],
+                                rings=False, tint=None, spin=40 + i * 9, behind=m_back, front=m_front)
+        defs += [pl_defs, m_defs]
+        tx = 176
+        chip = job["when"]
+        chip_w = 16 + 7.6 * len(chip)
+        live = chip == "ONGOING" or chip.endswith("PRESENT")
+        points = "".join(
+            f'<path d="M{tx + 3},{y + 112 + k * 24} l2.2,-5 l2.2,5 l-2.2,5z" fill="#A5B4FC"/>'
+            f'<text x="{tx + 16}" y="{y + 117 + k * 24}" font-size="14" fill="#CBD5F5">{escape(pt)}</text>'
+            for k, pt in enumerate(job["points"])
+        )
+        tags_x, tags = tx, []
+        for t in job["tech"]:
+            tw = 18 + 6.9 * len(t)
+            tags.append(
+                f'<rect x="{tags_x:.0f}" y="{y + 108 + len(job["points"]) * 24}" width="{tw:.0f}" height="20" rx="10" '
+                f'fill="#C7D2FE" fill-opacity=".06" stroke="#C7D2FE" stroke-opacity=".22"/>'
+                f'<text x="{tags_x + tw / 2:.0f}" y="{y + 122 + len(job["points"]) * 24}" text-anchor="middle" class="mono" '
+                f'font-size="11" fill="#C7D2FE">{escape(t)}</text>'
+            )
+            tags_x += tw + 8
+        pulse = (
+            f'<circle cx="{w - 56 - chip_w + 12:.0f}" cy="{y + 25}" r="3" fill="#34D399">'
+            f'<animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>'
+            if live else ""
+        )
+        rows.append(f"""
+{pl}
+<text x="{tx}" y="{y + 30}" class="mono" font-size="11.5" letter-spacing="3.5" fill="#8B92C9">{escape(job['org'])}</text>
+<text x="{tx - 1}" y="{y + 60}" font-size="23" font-weight="700" fill="url(#{p}title)">{escape(job['role'])}</text>
+<text x="{tx}" y="{y + 84}" font-size="14" fill="#A5B4FC">{escape(job['summary'])}</text>
+<rect x="{w - 48 - chip_w:.0f}" y="{y + 14}" width="{chip_w:.0f}" height="22" rx="11" fill="#34D399" fill-opacity="{.1 if live else 0}" stroke="{'#34D399' if live else '#8B92C9'}" stroke-opacity=".5"/>
+{pulse}
+<text x="{w - 48 - chip_w / 2 + (5 if live else 0):.0f}" y="{y + 29}" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="1.3" fill="{'#6EE7B7' if live else '#C7D2FE'}">{escape(chip)}</text>
+{points}
+{''.join(tags)}
+<rect x="{tx}" y="{y + row_h - 14}" width="{w - tx - 48}" height="1" fill="#C7D2FE" opacity="{0 if i == len(EXPERIENCE) - 1 else 0.07}"/>
+""")
+    first, last = starts[0] + 52, starts[-1] + 52
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Experience: {escape(', '.join(j['role'] + ' at ' + j['org'].title() for j in EXPERIENCE))}">
+<title>Flight log</title>
+{sc.STYLE}
+<defs>{''.join(defs)}
+<linearGradient id="{p}title" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
+<linearGradient id="{p}beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0"/><stop offset=".15" stop-color="#A5B4FC" stop-opacity=".45"/><stop offset=".85" stop-color="#A5B4FC" stop-opacity=".45"/><stop offset="1" stop-color="#A5B4FC" stop-opacity="0"/></linearGradient>
+<linearGradient id="{p}shade" x1="0" x2="1"><stop offset="0" stop-color="#020209" stop-opacity=".5"/><stop offset="1" stop-color="#020209" stop-opacity=".2"/></linearGradient>
+</defs>
+<g clip-path="url(#{p}frame)">
+{bg}
+<rect width="{w}" height="{h}" fill="url(#{p}shade)"/>
+{sc.meteor(p, w - 180, 46, 6)}
+{sc.vignette(p, w, h)}
+<text x="48" y="62" class="mono" font-size="12" letter-spacing="4.5" fill="#A5B4FC">✦  FLIGHT LOG</text>
+<text x="46" y="102" font-size="30" font-weight="300" letter-spacing="-.3" fill="url(#{p}title)">Where I'm <tspan font-weight="700">in orbit right now</tspan></text>
+<rect x="{line_x - 0.5}" y="{first - 60}" width="1" height="{last - first + 140}" fill="url(#{p}beam)"/>
+<circle r="2.6" fill="#E0E7FF"><animateMotion dur="6s" repeatCount="indefinite" path="M{line_x},{first + 40} L{line_x},{last - 40}"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="6s" repeatCount="indefinite"/></circle>
+{''.join(rows)}
+</g>
+{sc.frame(w, h, 22)}
+</svg>
+"""

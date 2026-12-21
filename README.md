@@ -29,6 +29,7 @@
 pranay@vonamala:~$ whoami
 Pranay Kumar Vonamala
 ├── role        AI/ML, Model Training & Full-Stack Engineering Intern @ 10X Technologies
+├── also        AI Intern @ Infosys Springboard
 ├── studying    B.Tech CSE (Information Security), VIT Vellore · 2024 - 2028
 ├── building    Sentinel AI · Textora Engine · Veyra · SupportFlow AI · Spendly
 ├── exploring   LLMs · RAG · agentic systems · AI red teaming · threat intelligence
@@ -50,30 +51,18 @@ I build software at the intersection of **AI and security**: LLM-powered threat 
 
 ## ✦ &nbsp;Current Orbit
 
-- **Working:** AI/ML, Model Training & Full-Stack Engineering Intern at **10X Technologies** (since Aug 2026), covering model training workflows, large-scale data collection, OCR and transcription, and LLM / RAG / ONNX / GGUF pipelines.
+- **Working:** AI/ML, Model Training & Full-Stack Engineering Intern at **10X Technologies** (since Aug 2026), and AI Intern at **Infosys Springboard**.
 - **Red-teaming:** hardening the output scorers of AI red-teaming toolkits (Microsoft PyRIT, NVIDIA garak).
-- **Building:** AI security, network security, data engineering, product intelligence, compilers, agents and fintech (below).
+- **Building:** AI security, network security, data engineering, product intelligence, compilers, agents and fintech (see the Galaxy Map).
 - **Learning:** LLM engineering, AI agents, Hugging Face, system design, advanced security.
 
 <br/>
 
-## ✦ &nbsp;Planetary Systems
+## ✦ &nbsp;Flight Log
 
-Every project I've built, each its own world. Click a planet to land on its repository.
-
-<!-- PROJECTS:START -->
 <div align="center">
-<a href="https://github.com/Pranay-Kumar-02/sentinel-ai"><img src="./assets/project-01.svg" width="100%" alt="Sentinel AI" /></a>
-<a href="https://github.com/Pranay-Kumar-02/textora-engine"><img src="./assets/project-02.svg" width="100%" alt="Textora Engine" /></a>
-<a href="https://github.com/Pranay-Kumar-02/flux-v2x"><img src="./assets/project-03.svg" width="100%" alt="FluxV2X" /></a>
-<a href="https://github.com/Pranay-Kumar-02/elucis-ai"><img src="./assets/project-04.svg" width="100%" alt="Elucis AI" /></a>
-<a href="https://github.com/Pranay-Kumar-02/supportflow-ai"><img src="./assets/project-05.svg" width="100%" alt="SupportFlow AI" /></a>
-<a href="https://github.com/Pranay-Kumar-02/veyra-visual-compiler"><img src="./assets/project-06.svg" width="100%" alt="Veyra Visual Compiler" /></a>
-<a href="https://github.com/Pranay-Kumar-02/trafiora"><img src="./assets/project-07.svg" width="100%" alt="Trafiora" /></a>
-<a href="https://github.com/Pranay-Kumar-02/spendly"><img src="./assets/project-08.svg" width="100%" alt="Spendly" /></a>
-<a href="https://github.com/Pranay-Kumar-02/pranay-portfolio"><img src="./assets/project-09.svg" width="100%" alt="Engineering Portfolio" /></a>
+  <img src="./assets/experience.svg" width="100%" alt="Experience: AI Intern at Infosys Springboard (ongoing); AI/ML, Model Training and Full-Stack Engineering Intern at 10X Technologies (Aug 2026 to present)" />
 </div>
-<!-- PROJECTS:END -->
 
 <br/>
 
