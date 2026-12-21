@@ -1,59 +1,69 @@
-<div align="center"> 
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,45:6D28D9,100:C084FC&text=Pranay%20Kumar%20Vonamala&fontColor=ffffff&fontSize=46&fontAlignY=36&animation=fadeIn&desc=AI%20Engineering%20%C2%B7%20Cybersecurity%20%C2%B7%20Full-Stack&descAlignY=58&descSize=18" width="100%" alt="Pranay Kumar Vonamala" />
+<img src="./assets/header.svg" width="100%" alt="Pranay Kumar Vonamala, AI Engineering, Cybersecurity, Full-Stack" />
 
 <a href="https://github.com/Pranay-Kumar-02">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=C084FC&center=true&vCenter=true&width=760&height=40&lines=Building+AI-native+security+tools;LLMs+%C2%B7+RAG+%C2%B7+Agentic+AI+%C2%B7+Threat+Intelligence;AI%2FML+%26+Full-Stack+Intern+%40+10X+Technologies;B.Tech+CSE+(Information+Security)+%40+VIT+Vellore" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=C4B5FD&center=true&vCenter=true&width=760&height=40&lines=%F0%9F%9A%80+Building+AI-native+security+tools;%F0%9F%9B%B0%EF%B8%8F+LLMs+%C2%B7+RAG+%C2%B7+Agentic+AI+%C2%B7+Threat+Intelligence;%F0%9F%94%AD+Red-teaming+LLMs+with+Microsoft+PyRIT+%26+NVIDIA+garak;%F0%9F%8C%8C+B.Tech+CSE+(Information+Security)+%40+VIT+Vellore" alt="Typing intro" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collaborations-7C3AED?style=for-the-badge" alt="Open to internships" />
-<img src="https://img.shields.io/badge/Focus-AI%20%7C%20Cybersecurity-A855F7?style=for-the-badge" alt="Focus" />
-<img src="https://img.shields.io/badge/Based%20in-Hyderabad-6D28D9?style=for-the-badge" alt="Hyderabad" />
+<img src="https://img.shields.io/badge/%F0%9F%9A%80%20Open%20to-Internships%20%26%20Collaborations-4C1D95?style=for-the-badge&labelColor=0B0B1A" alt="Open to internships" />
+<img src="https://img.shields.io/badge/%F0%9F%9B%B8%20Orbit-AI%20%7C%20Cybersecurity-6D28D9?style=for-the-badge&labelColor=0B0B1A" alt="Focus" />
+<img src="https://img.shields.io/badge/%F0%9F%93%8D%20Base-Hyderabad-1E3A8A?style=for-the-badge&labelColor=0B0B1A" alt="Hyderabad" />
 
 <br/><br/>
 
-<a href="https://pranay-kumar-vonamala.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://pranay-kumar-vonamala.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B0B1A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/pranay-kumar-vonamala/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:vonamala.pranay@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=Pranay-Kumar-02&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Pranay-Kumar-02&style=for-the-badge&color=6D28D9&label=%E2%9C%A6+VISITORS+FROM+EARTH" alt="Profile views" />
 
 </div>
 
 <br/>
 
-## `whoami`
+## 🛸 Mission Control: `whoami`
 
 ```text
-Pranay Kumar Vonamala
-├── role        AI/ML, Model Training & Full-Stack Engineering Intern @ 10X Technologies
-├── studying    B.Tech CSE (Information Security), VIT Vellore · 2024 - 2028
-├── building    Sentinel AI · Textora Engine · Veyra · SupportFlow AI · Spendly
-├── obsessed    LLMs · RAG · agentic systems · threat intelligence · data pipelines
-└── philosophy  Build. Learn. Secure. Repeat.
+🌍 Pranay Kumar Vonamala
+├── 🛰️  role        AI/ML, Model Training & Full-Stack Engineering Intern @ 10X Technologies
+├── 🎓  studying    B.Tech CSE (Information Security), VIT Vellore · 2024 - 2028
+├── 🚀  building    Sentinel AI · Textora Engine · Veyra · SupportFlow AI · Spendly
+├── 🔭  exploring   LLMs · RAG · agentic systems · AI red teaming · threat intelligence
+└── ✦   philosophy  Build. Learn. Secure. Repeat.
 ```
 
-I build software at the intersection of **AI and security**: LLM-powered threat analysis, multi-agent systems, and the data infrastructure underneath real AI products. I care about systems that are explainable, honest about what they know, and secure by design.
+I build software at the intersection of **AI and security**: LLM-powered threat analysis, multi-agent systems, AI red-teaming tools, and the data infrastructure underneath real AI products. I care about systems that are explainable, honest about what they know, and secure by design.
 
 <br/>
 
-## Currently
+## 🌌 Galaxy Map
+
+<div align="center">
+  <img src="./assets/galaxy-map.svg" width="100%" alt="Galaxy map: my projects as planets, sized by stars and linked by shared language or topic" />
+  <br/><sub>Rebuilt every day from my repositories by a GitHub Action.</sub>
+</div>
+
+<br/>
+
+## 🛰️ Current Orbit
 
 - 🏢 **Working:** AI/ML, Model Training & Full-Stack Engineering Intern at **10X Technologies** (since Aug 2026), covering model training workflows, large-scale data collection, OCR and transcription, and LLM / RAG / ONNX / GGUF pipelines.
-- 🔨 **Building:** five projects across AI security, data engineering, compilers, agents and fintech (below).
+- 🔭 **Red-teaming:** hardening the output scorers of AI red-teaming toolkits (Microsoft PyRIT, NVIDIA garak).
+- 🚀 **Building:** five projects across AI security, data engineering, compilers, agents and fintech (below).
 - 📚 **Learning:** LLM engineering, AI agents, Hugging Face, system design, advanced security.
 
 <br/>
 
-## Projects
+## 🪐 Featured Planets
 
 Every one of these taught me something different. Each is built end to end.
 
 <table>
   <tr>
     <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/sentinel-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=sentinel-ai&theme=transparent&title_color=C084FC&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=6D28D9&border_radius=12" width="100%" alt="Sentinel AI" /></a>
+      <a href="https://github.com/Pranay-Kumar-02/sentinel-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=sentinel-ai&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Sentinel AI" /></a>
     </td>
     <td width="54%" valign="top">
       <h3>🛡️ Sentinel AI</h3>
@@ -68,7 +78,7 @@ Every one of these taught me something different. Each is built end to end.
   </tr>
   <tr>
     <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/textora-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=textora-engine&theme=transparent&title_color=C084FC&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=6D28D9&border_radius=12" width="100%" alt="Textora Engine" /></a>
+      <a href="https://github.com/Pranay-Kumar-02/textora-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=textora-engine&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Textora Engine" /></a>
     </td>
     <td width="54%" valign="top">
       <h3>🎞️ Textora Engine</h3>
@@ -83,7 +93,7 @@ Every one of these taught me something different. Each is built end to end.
   </tr>
   <tr>
     <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/veyra-visual-compiler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=veyra-visual-compiler&theme=transparent&title_color=C084FC&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=6D28D9&border_radius=12" width="100%" alt="Veyra Visual Compiler" /></a>
+      <a href="https://github.com/Pranay-Kumar-02/veyra-visual-compiler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=veyra-visual-compiler&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Veyra Visual Compiler" /></a>
     </td>
     <td width="54%" valign="top">
       <h3>🧬 Veyra Visual Compiler</h3>
@@ -98,7 +108,7 @@ Every one of these taught me something different. Each is built end to end.
   </tr>
   <tr>
     <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/supportflow-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=supportflow-ai&theme=transparent&title_color=C084FC&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=6D28D9&border_radius=12" width="100%" alt="SupportFlow AI" /></a>
+      <a href="https://github.com/Pranay-Kumar-02/supportflow-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=supportflow-ai&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="SupportFlow AI" /></a>
     </td>
     <td width="54%" valign="top">
       <h3>🤖 SupportFlow AI</h3>
@@ -113,7 +123,7 @@ Every one of these taught me something different. Each is built end to end.
   </tr>
   <tr>
     <td width="46%" valign="top" align="center">
-      <a href="https://github.com/Pranay-Kumar-02/spendly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=spendly&theme=transparent&title_color=C084FC&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=6D28D9&border_radius=12" width="100%" alt="Spendly" /></a>
+      <a href="https://github.com/Pranay-Kumar-02/spendly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Pranay-Kumar-02&repo=spendly&theme=transparent&title_color=C4B5FD&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=4C1D95&border_radius=12" width="100%" alt="Spendly" /></a>
     </td>
     <td width="54%" valign="top">
       <h3>💸 Spendly</h3>
@@ -130,7 +140,19 @@ Every one of these taught me something different. Each is built end to end.
 
 <br/>
 
-## Tech Stack
+## ☄️ Open-Source Missions
+
+| Mission | Organization | What I shipped | Status |
+|---|---|---|---|
+| [ReactiveUI](https://github.com/reactiveui/ReactiveUI) | .NET Foundation | Fixes to the WPF, WinUI, WinForms and MAUI packages | 🟢 Released in 24.3.0 |
+| [PyRIT](https://github.com/microsoft/PyRIT/pulls?q=is%3Apr+author%3APranay-Kumar-02) | Microsoft (AI Red Team) | Security-scorer bypass fixes: path traversal, netcat reverse shells, LDAP and SQL injection | 🟡 In review |
+| [garak](https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3APranay-Kumar-02) | NVIDIA | Config validation for `eval_threshold` and `generations` | 🟡 In review |
+
+**Sentinel AI** and **Textora Engine** are MIT-licensed and open to issues and PRs.
+
+<br/>
+
+## 🧰 Launch Stack
 
 <div align="center">
 
@@ -168,13 +190,6 @@ Every one of these taught me something different. Each is built end to end.
 
 </div>
 
-<br/>
-
-## Open Source
-
-- **[ReactiveUI](https://github.com/reactiveui/ReactiveUI):** contributed fixes to the WPF, WinUI, WinForms and MAUI packages, shipped in release 24.3.0.
-- **Sentinel AI** and **Textora Engine** are MIT-licensed and open to issues and PRs.
-
 <details>
 <summary><b>Certifications</b></summary>
 <br/>
@@ -189,16 +204,16 @@ Every one of these taught me something different. Each is built end to end.
 
 <br/>
 
-## GitHub Mission Control
+## 📡 Telemetry
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Pranay-Kumar-02&show_icons=true&hide_rank=true&theme=transparent&title_color=C084FC&text_color=C9D1D9&icon_color=A855F7&bg_color=0D1117&border_color=6D28D9&border_radius=12&count_private=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranay-Kumar-02&layout=compact&theme=transparent&title_color=C084FC&text_color=C9D1D9&bg_color=0D1117&border_color=6D28D9&border_radius=12" height="170" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Pranay-Kumar-02&show_icons=true&hide_rank=true&count_private=true&theme=transparent&title_color=C4B5FD&text_color=E2E8F0&icon_color=FCD34D&bg_color=0B0B1A&border_color=4C1D95&border_radius=14" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranay-Kumar-02&layout=compact&theme=transparent&title_color=C4B5FD&text_color=E2E8F0&icon_color=FCD34D&bg_color=0B0B1A&border_color=4C1D95&border_radius=14" height="170" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=Pranay-Kumar-02&theme=midnight-purple&hide_border=true&background=00000000&ring=A855F7&fire=C084FC&currStreakLabel=FFFFFF" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=Pranay-Kumar-02&theme=midnight-purple&hide_border=true&background=0B0B1A&ring=FCD34D&fire=C4B5FD&currStreakLabel=FFFFFF&stroke=4C1D95" alt="Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranay-Kumar-02&theme=react-dark&hide_border=true&radius=18&line=A855F7&color=C084FC&point=FFFFFF" alt="Activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranay-Kumar-02&bg_color=0B0B1A&color=C4B5FD&line=8B5CF6&point=FCD34D&area=true&area_color=4C1D95&hide_border=true&radius=14" width="100%" alt="Activity graph" />
 
 <img src="https://raw.githubusercontent.com/Pranay-Kumar-02/Pranay-Kumar-02/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
@@ -210,10 +225,10 @@ Every one of these taught me something different. Each is built end to end.
 
 > *"Great software isn't just written, it's engineered with curiosity."*
 
-**Let's build something intelligent and secure together.**
+**🚀 Let's build something intelligent and secure together.**
 
-<a href="mailto:vonamala.pranay@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a>
+<a href="mailto:vonamala.pranay@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%A1%20Open%20a%20channel-6D28D9?style=for-the-badge&labelColor=0B0B1A" alt="Get in touch" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:C084FC,50:6D28D9,100:0D1117" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>

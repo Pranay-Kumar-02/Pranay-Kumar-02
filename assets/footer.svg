@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="">
+
+<style>
+  .tw0{animation:tw 3.2s ease-in-out infinite}
+  .tw1{animation:tw 4.6s ease-in-out infinite}
+  .tw2{animation:tw 6.1s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+  .pulse{animation:pulse 4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+  .shoot{animation:shoot 9s linear infinite;opacity:0}
+  .shoot.b{animation-delay:4.5s}
+  @keyframes shoot{0%{transform:translate(0,0);opacity:0}3%{opacity:1}12%{transform:translate(-420px,210px);opacity:0}100%{opacity:0}}
+  .flow{stroke-dasharray:4 7;animation:flow 6s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-110}}
+  text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',Consolas,'Courier New',monospace}
+</style>
+
+<defs>
+<radialGradient id="space" cx="50%" cy="45%" r="75%">
+  <stop offset="0" stop-color="#140B2E"/><stop offset=".55" stop-color="#0A0A1F"/><stop offset="1" stop-color="#05050F"/>
+</radialGradient>
+<radialGradient id="neb1"><stop offset="0" stop-color="#7C3AED" stop-opacity=".55"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb2"><stop offset="0" stop-color="#2563EB" stop-opacity=".45"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+<radialGradient id="neb3"><stop offset="0" stop-color="#DB2777" stop-opacity=".35"/><stop offset="1" stop-color="#DB2777" stop-opacity="0"/></radialGradient>
+<linearGradient id="trail" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+<linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05050F" stop-opacity="0"/><stop offset="1" stop-color="#7C3AED" stop-opacity=".45"/></linearGradient>
+</defs>
+<rect width="1200" height="120" rx="20" fill="url(#space)"/>
+<rect width="1200" height="120" rx="20" fill="url(#horizon)"/>
+<circle class="tw0" cx="1109.8" cy="113.8" r="1.6" fill="#FFFFFF" style="animation-delay:0.07s"/>
+<circle class="tw1" cx="368.1" cy="45.5" r="0.8" fill="#FFFFFF" style="animation-delay:2.90s"/>
+<circle class="tw2" cx="320.9" cy="1.7" r="1.0" fill="#BFDBFE" style="animation-delay:3.61s"/>
+<circle class="tw0" cx="127.1" cy="117.8" r="0.8" fill="#BFDBFE" style="animation-delay:0.08s"/>
+<circle class="tw1" cx="753.2" cy="51.8" r="1.6" fill="#FFFFFF" style="animation-delay:0.82s"/>
+<circle class="tw2" cx="42.4" cy="44.3" r="0.6" fill="#FDE68A" style="animation-delay:0.86s"/>
+<circle class="tw0" cx="882.3" cy="67.9" r="1.6" fill="#E9D5FF" style="animation-delay:3.87s"/>
+<circle class="tw1" cx="337.5" cy="117.0" r="1.0" fill="#FFFFFF" style="animation-delay:3.26s"/>
+<circle class="tw2" cx="213.2" cy="58.0" r="1.6" fill="#BFDBFE" style="animation-delay:2.70s"/>
+<circle class="tw0" cx="196.3" cy="95.9" r="1.0" fill="#E9D5FF" style="animation-delay:2.69s"/>
+<circle class="tw1" cx="624.1" cy="69.9" r="0.5" fill="#FFFFFF" style="animation-delay:1.70s"/>
+<circle class="tw2" cx="681.6" cy="112.8" r="0.8" fill="#FDE68A" style="animation-delay:1.32s"/>
+<circle class="tw0" cx="443.6" cy="34.6" r="0.8" fill="#BFDBFE" style="animation-delay:2.20s"/>
+<circle class="tw1" cx="310.1" cy="12.9" r="1.6" fill="#FFFFFF" style="animation-delay:2.83s"/>
+<circle class="tw2" cx="994.3" cy="28.6" r="1.0" fill="#FFFFFF" style="animation-delay:3.67s"/>
+<circle class="tw0" cx="711.2" cy="113.5" r="0.6" fill="#BFDBFE" style="animation-delay:3.90s"/>
+<circle class="tw1" cx="67.1" cy="49.9" r="0.5" fill="#FFFFFF" style="animation-delay:3.24s"/>
+<circle class="tw2" cx="824.6" cy="116.8" r="1.6" fill="#FFFFFF" style="animation-delay:2.15s"/>
+<circle class="tw0" cx="1185.9" cy="89.9" r="0.8" fill="#FFFFFF" style="animation-delay:3.90s"/>
+<circle class="tw1" cx="452.4" cy="23.2" r="0.5" fill="#E9D5FF" style="animation-delay:1.86s"/>
+<circle class="tw2" cx="236.0" cy="112.0" r="0.8" fill="#FFFFFF" style="animation-delay:0.37s"/>
+<circle class="tw0" cx="667.6" cy="77.9" r="1.2" fill="#FDE68A" style="animation-delay:2.23s"/>
+<circle class="tw1" cx="286.4" cy="12.0" r="0.6" fill="#FFFFFF" style="animation-delay:1.78s"/>
+<circle class="tw2" cx="411.3" cy="107.1" r="1.6" fill="#FFFFFF" style="animation-delay:3.58s"/>
+<circle class="tw0" cx="825.3" cy="49.5" r="1.2" fill="#FFFFFF" style="animation-delay:2.18s"/>
+<circle class="tw1" cx="510.1" cy="35.9" r="1.6" fill="#FDE68A" style="animation-delay:2.44s"/>
+<circle class="tw2" cx="61.8" cy="34.2" r="0.5" fill="#FFFFFF" style="animation-delay:1.33s"/>
+<circle class="tw0" cx="671.2" cy="100.2" r="0.6" fill="#FFFFFF" style="animation-delay:3.81s"/>
+<circle class="tw1" cx="94.3" cy="67.4" r="1.0" fill="#FFFFFF" style="animation-delay:0.94s"/>
+<circle class="tw2" cx="673.0" cy="56.5" r="0.8" fill="#E9D5FF" style="animation-delay:0.02s"/>
+<circle class="tw0" cx="452.6" cy="94.3" r="0.6" fill="#BFDBFE" style="animation-delay:0.81s"/>
+<circle class="tw1" cx="817.4" cy="20.8" r="0.8" fill="#BFDBFE" style="animation-delay:3.82s"/>
+<circle class="tw2" cx="504.0" cy="33.3" r="1.0" fill="#FDE68A" style="animation-delay:2.88s"/>
+<circle class="tw0" cx="213.2" cy="63.9" r="0.8" fill="#FFFFFF" style="animation-delay:0.91s"/>
+<circle class="tw1" cx="74.7" cy="106.8" r="0.8" fill="#FFFFFF" style="animation-delay:2.69s"/>
+<circle class="tw2" cx="726.1" cy="35.0" r="0.8" fill="#BFDBFE" style="animation-delay:1.40s"/>
+<circle class="tw0" cx="362.6" cy="115.2" r="0.8" fill="#FFFFFF" style="animation-delay:1.55s"/>
+<circle class="tw1" cx="503.5" cy="98.0" r="0.8" fill="#FDE68A" style="animation-delay:3.53s"/>
+<circle class="tw2" cx="646.6" cy="82.9" r="0.8" fill="#FFFFFF" style="animation-delay:3.57s"/>
+<circle class="tw0" cx="1185.6" cy="17.6" r="0.8" fill="#FFFFFF" style="animation-delay:2.48s"/>
+<circle class="tw1" cx="1187.7" cy="33.3" r="1.6" fill="#BFDBFE" style="animation-delay:0.03s"/>
+<circle class="tw2" cx="44.5" cy="93.9" r="0.5" fill="#FFFFFF" style="animation-delay:3.05s"/>
+<circle class="tw0" cx="676.7" cy="56.3" r="0.8" fill="#FFFFFF" style="animation-delay:1.10s"/>
+<circle class="tw1" cx="434.7" cy="17.6" r="1.6" fill="#FFFFFF" style="animation-delay:0.72s"/>
+<circle class="tw2" cx="610.9" cy="73.3" r="0.8" fill="#E9D5FF" style="animation-delay:3.94s"/>
+<circle class="tw0" cx="749.6" cy="83.6" r="1.0" fill="#FFFFFF" style="animation-delay:0.16s"/>
+<circle class="tw1" cx="144.3" cy="89.5" r="0.5" fill="#FFFFFF" style="animation-delay:2.44s"/>
+<circle class="tw2" cx="167.0" cy="87.8" r="0.8" fill="#E9D5FF" style="animation-delay:2.28s"/>
+<circle class="tw0" cx="924.8" cy="98.6" r="1.0" fill="#FDE68A" style="animation-delay:0.41s"/>
+<circle class="tw1" cx="35.2" cy="42.1" r="0.6" fill="#FFFFFF" style="animation-delay:0.82s"/>
+<circle class="tw2" cx="511.9" cy="38.0" r="1.0" fill="#FFFFFF" style="animation-delay:2.13s"/>
+<circle class="tw0" cx="1030.8" cy="52.3" r="0.8" fill="#FDE68A" style="animation-delay:2.60s"/>
+<circle class="tw1" cx="893.8" cy="111.1" r="0.8" fill="#BFDBFE" style="animation-delay:3.55s"/>
+<circle class="tw2" cx="1177.7" cy="117.9" r="0.6" fill="#E9D5FF" style="animation-delay:1.52s"/>
+<circle class="tw0" cx="928.8" cy="99.7" r="0.5" fill="#BFDBFE" style="animation-delay:1.58s"/>
+<circle class="tw1" cx="869.0" cy="91.0" r="1.0" fill="#FFFFFF" style="animation-delay:0.84s"/>
+<circle class="tw2" cx="488.2" cy="7.0" r="0.8" fill="#BFDBFE" style="animation-delay:1.89s"/>
+<circle class="tw0" cx="192.3" cy="111.7" r="0.8" fill="#FFFFFF" style="animation-delay:3.82s"/>
+<circle class="tw1" cx="42.1" cy="35.5" r="1.6" fill="#FFFFFF" style="animation-delay:1.60s"/>
+<circle class="tw2" cx="440.8" cy="59.8" r="0.5" fill="#FDE68A" style="animation-delay:3.59s"/>
+<circle class="tw0" cx="757.6" cy="97.7" r="0.6" fill="#BFDBFE" style="animation-delay:3.93s"/>
+<circle class="tw1" cx="793.1" cy="51.6" r="0.5" fill="#BFDBFE" style="animation-delay:3.36s"/>
+<circle class="tw2" cx="469.7" cy="45.9" r="0.5" fill="#FFFFFF" style="animation-delay:1.69s"/>
+<circle class="tw0" cx="420.3" cy="113.2" r="1.2" fill="#E9D5FF" style="animation-delay:2.88s"/>
+<circle class="tw1" cx="172.3" cy="118.1" r="1.6" fill="#FDE68A" style="animation-delay:3.25s"/>
+<circle class="tw2" cx="557.0" cy="90.1" r="0.5" fill="#BFDBFE" style="animation-delay:1.89s"/>
+<circle class="tw0" cx="174.7" cy="77.0" r="0.8" fill="#FFFFFF" style="animation-delay:2.48s"/>
+<circle class="tw1" cx="900.3" cy="72.8" r="1.0" fill="#FFFFFF" style="animation-delay:3.41s"/>
+<circle class="tw2" cx="939.5" cy="37.5" r="1.2" fill="#E9D5FF" style="animation-delay:1.72s"/>
+<circle class="tw0" cx="1094.7" cy="112.5" r="1.0" fill="#E9D5FF" style="animation-delay:1.35s"/>
+<circle class="tw1" cx="886.8" cy="26.4" r="1.2" fill="#FDE68A" style="animation-delay:3.15s"/>
+<circle class="tw2" cx="674.5" cy="7.6" r="1.6" fill="#FFFFFF" style="animation-delay:2.67s"/>
+<circle class="tw0" cx="134.9" cy="110.5" r="0.8" fill="#FFFFFF" style="animation-delay:3.82s"/>
+<circle class="tw1" cx="699.0" cy="99.5" r="1.6" fill="#FFFFFF" style="animation-delay:2.88s"/>
+<circle class="tw2" cx="1148.6" cy="75.8" r="1.0" fill="#E9D5FF" style="animation-delay:1.09s"/>
+<circle class="tw0" cx="687.4" cy="119.1" r="1.2" fill="#FFFFFF" style="animation-delay:3.50s"/>
+<circle class="tw1" cx="236.9" cy="88.2" r="1.2" fill="#FFFFFF" style="animation-delay:2.63s"/>
+<circle class="tw2" cx="158.0" cy="100.2" r="0.8" fill="#FFFFFF" style="animation-delay:2.95s"/>
+<circle class="tw0" cx="1077.1" cy="31.2" r="0.5" fill="#FDE68A" style="animation-delay:3.24s"/>
+<circle class="tw1" cx="911.0" cy="68.3" r="1.0" fill="#BFDBFE" style="animation-delay:3.19s"/>
+<circle class="tw2" cx="763.6" cy="16.7" r="1.6" fill="#FFFFFF" style="animation-delay:1.42s"/>
+<circle class="tw0" cx="700.5" cy="61.5" r="0.8" fill="#FFFFFF" style="animation-delay:3.41s"/>
+<circle class="tw1" cx="98.2" cy="39.1" r="1.2" fill="#FDE68A" style="animation-delay:0.14s"/>
+<circle class="tw2" cx="199.7" cy="36.9" r="1.6" fill="#FFFFFF" style="animation-delay:0.57s"/>
+<circle class="tw0" cx="167.8" cy="70.0" r="0.5" fill="#FDE68A" style="animation-delay:3.35s"/>
+<circle class="tw1" cx="902.6" cy="23.6" r="0.6" fill="#FDE68A" style="animation-delay:2.71s"/>
+<circle class="tw2" cx="776.6" cy="72.1" r="1.6" fill="#FFFFFF" style="animation-delay:3.36s"/>
+<circle class="tw0" cx="319.4" cy="72.0" r="1.6" fill="#FDE68A" style="animation-delay:2.87s"/>
+<circle class="tw1" cx="1142.2" cy="109.8" r="0.6" fill="#FFFFFF" style="animation-delay:2.03s"/>
+<circle class="tw2" cx="429.3" cy="24.6" r="1.0" fill="#BFDBFE" style="animation-delay:3.93s"/>
+<circle class="tw0" cx="921.9" cy="11.9" r="0.6" fill="#FFFFFF" style="animation-delay:1.48s"/>
+<circle class="tw1" cx="1062.2" cy="55.1" r="0.6" fill="#FDE68A" style="animation-delay:2.20s"/>
+<circle class="tw2" cx="296.7" cy="4.6" r="1.0" fill="#FFFFFF" style="animation-delay:3.10s"/>
+<circle class="tw0" cx="883.4" cy="18.3" r="1.0" fill="#E9D5FF" style="animation-delay:2.55s"/>
+<circle class="tw1" cx="911.0" cy="53.6" r="0.5" fill="#FFFFFF" style="animation-delay:3.71s"/>
+<circle class="tw2" cx="318.6" cy="88.6" r="0.8" fill="#E9D5FF" style="animation-delay:1.20s"/>
+<circle class="tw0" cx="962.1" cy="109.3" r="1.6" fill="#FFFFFF" style="animation-delay:1.62s"/>
+<circle class="tw1" cx="799.7" cy="45.2" r="1.2" fill="#FFFFFF" style="animation-delay:0.70s"/>
+<circle class="tw2" cx="1056.1" cy="113.3" r="0.5" fill="#FFFFFF" style="animation-delay:3.43s"/>
+<circle class="tw0" cx="933.7" cy="83.2" r="0.5" fill="#E9D5FF" style="animation-delay:3.79s"/>
+<circle class="tw1" cx="760.3" cy="111.0" r="0.6" fill="#BFDBFE" style="animation-delay:1.19s"/>
+<circle class="tw2" cx="635.8" cy="62.7" r="1.0" fill="#FDE68A" style="animation-delay:2.28s"/>
+<circle class="tw0" cx="758.7" cy="61.4" r="1.2" fill="#FFFFFF" style="animation-delay:2.40s"/>
+<circle class="tw1" cx="482.9" cy="40.7" r="0.6" fill="#FFFFFF" style="animation-delay:3.57s"/>
+<circle class="tw2" cx="944.2" cy="65.8" r="0.8" fill="#BFDBFE" style="animation-delay:1.40s"/>
+<circle class="tw0" cx="1111.2" cy="93.7" r="1.2" fill="#FFFFFF" style="animation-delay:1.10s"/>
+<circle class="tw1" cx="139.5" cy="73.2" r="0.6" fill="#E9D5FF" style="animation-delay:1.70s"/>
+<circle class="tw2" cx="1063.3" cy="29.5" r="0.5" fill="#FDE68A" style="animation-delay:2.77s"/>
+<circle class="tw0" cx="307.2" cy="111.2" r="0.6" fill="#FFFFFF" style="animation-delay:3.93s"/>
+<circle class="tw1" cx="1179.8" cy="17.8" r="1.2" fill="#E9D5FF" style="animation-delay:2.98s"/>
+<g class="shoot"><line x1="1000" y1="30" x2="1090" y2="-15" stroke="url(#trail)" stroke-width="1.6"/><circle cx="1000" cy="30" r="1.8" fill="#fff"/></g><g class="shoot b"><line x1="800" y1="60" x2="870" y2="25" stroke="url(#trail)" stroke-width="1.3"/><circle cx="800" cy="60" r="1.5" fill="#fff"/></g>
+<text x="600.0" y="68" text-anchor="middle" font-size="15" fill="#C4B5FD" class="mono" letter-spacing="5">TO INFINITY AND BEYOND ✦ THANKS FOR VISITING</text>
+</svg>
