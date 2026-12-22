@@ -344,7 +344,7 @@
 <rect width="1000" height="850" fill="url(#ovig)"/>
 <text x="48" y="62" class="mono" font-size="12" letter-spacing="4.5" fill="#A5B4FC">✦  OPEN-SOURCE MISSIONS</text>
 <text x="46" y="102" font-size="30" font-weight="300" letter-spacing="-.3" fill="url(#otitle)">Where I've shipped <tspan font-weight="700">beyond my own orbit</tspan></text>
-<text x="952" y="62" text-anchor="end" class="mono" font-size="11" letter-spacing="2" fill="#8B92C9">50 PULL REQUESTS  ·  44 MERGED  ·  5 PROJECTS</text>
+<text x="952" y="62" text-anchor="end" class="mono" font-size="11" letter-spacing="2" fill="#8B92C9">51 PULL REQUESTS  ·  44 MERGED  ·  5 PROJECTS</text>
 <rect x="85.5" y="154" width="1" height="588" fill="url(#obeam)"/>
 <circle r="3" fill="#E0E7FF"><animateMotion dur="7s" repeatCount="indefinite" path="M86,154 L86,742"/>
   <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="7s" repeatCount="indefinite"/></circle>
@@ -363,8 +363,8 @@
   <text x="128" y="247" font-size="14" fill="#CBD5F5">Closed bypasses in its security scorers: path traversal, reverse shells, LDAP and SQL injection</text>
   <rect x="864" y="158" width="88" height="22" rx="11" fill="#60A5FA" fill-opacity=".12" stroke="#60A5FA" stroke-opacity=".55"/>
   <text x="908" y="173" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="#60A5FA">IN REVIEW</text>
-  <text x="952" y="210" text-anchor="end" font-size="26" font-weight="300" fill="#F1F0FF">4 PRs</text>
-  <text x="952" y="230" text-anchor="end" class="mono" font-size="11" letter-spacing="1" fill="#8B92C9">4 OPEN</text>
+  <text x="952" y="210" text-anchor="end" font-size="26" font-weight="300" fill="#F1F0FF">5 PRs</text>
+  <text x="952" y="230" text-anchor="end" class="mono" font-size="11" letter-spacing="1" fill="#8B92C9">5 OPEN</text>
   <rect x="128" y="268" width="824" height="1" fill="#C7D2FE" opacity="0.07"/>
 </g></a>
 <a href="https://github.com/NVIDIA/garak/pulls?q=is%3Apr+author%3APranay-Kumar-02" target="_blank"><g>
