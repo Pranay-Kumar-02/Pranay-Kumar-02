@@ -70,249 +70,249 @@
 </linearGradient>
 
 
-<clipPath id="g1pc"><circle cx="680.7" cy="420.7" r="31.2"/></clipPath>
-<filter id="g1surf" x="606" y="346" width="150" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01763 0.28846" numOctaves="5" seed="6"/>
+<clipPath id="g1pc"><circle cx="680.7" cy="420.7" r="32.0"/></clipPath>
+<filter id="g1surf" x="604" y="344" width="154" height="154" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01719 0.28125" numOctaves="5" seed="6"/>
+  <feColorMatrix type="matrix" values="0.3 0 0 0 0.06 0.5 0 0 0 0.1 0.85 0 0 0 0.22 0 0 0 0 1"/>
+</filter>
+<filter id="g1storm" x="604" y="344" width="154" height="154" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05000 0.21875" numOctaves="3" seed="11"/>
+  <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
+</filter>
+<radialGradient id="g1shade" cx="666.3000000000001" cy="404.7" r="56.0" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
+  <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
+</radialGradient>
+<linearGradient id="g1rim" x1="648.7" y1="388.7" x2="699.9000000000001" y2="439.9" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
+  <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="g1haze" cx="680.7" cy="420.7" r="43.2" gradientUnits="userSpaceOnUse">
+  <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
+  <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+</radialGradient>
+<filter id="g1soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.12"/></filter>
+<clipPath id="g1back"><rect x="-96.0" y="-96.0" width="192.0" height="96.0"/></clipPath>
+<clipPath id="g1front"><rect x="-96.0" y="0" width="192.0" height="96.0"/></clipPath>
+<linearGradient id="g1ringg" x1="-67.2" y1="0" x2="67.2" y2="0" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
+</linearGradient>
+
+
+<clipPath id="g2pc"><circle cx="611.7" cy="599.1" r="32.0"/></clipPath>
+<filter id="g2surf" x="535" y="522" width="154" height="154" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01719 0.28125" numOctaves="5" seed="7"/>
   <feColorMatrix type="matrix" values="0.95 0 0 0 0.16 0.48 0 0 0 0.05 0.3 0 0 0 0.04 0 0 0 0 1"/>
 </filter>
-<filter id="g1storm" x="606" y="346" width="150" height="150" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05128 0.22436" numOctaves="3" seed="11"/>
+<filter id="g2storm" x="535" y="522" width="154" height="154" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05000 0.21875" numOctaves="3" seed="12"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
-<radialGradient id="g1shade" cx="666.6600000000001" cy="405.09999999999997" r="54.6" gradientUnits="userSpaceOnUse">
+<radialGradient id="g2shade" cx="597.3000000000001" cy="583.1" r="56.0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
   <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
   <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
 </radialGradient>
-<linearGradient id="g1rim" x1="649.5" y1="389.5" x2="699.4200000000001" y2="439.41999999999996" gradientUnits="userSpaceOnUse">
+<linearGradient id="g2rim" x1="579.7" y1="567.1" x2="630.9000000000001" y2="618.3000000000001" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
   <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="g1haze" cx="680.7" cy="420.7" r="42.120000000000005" gradientUnits="userSpaceOnUse">
+<radialGradient id="g2haze" cx="611.7" cy="599.1" r="43.2" gradientUnits="userSpaceOnUse">
   <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
 </radialGradient>
-<filter id="g1soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.09"/></filter>
-<clipPath id="g1back"><rect x="-93.6" y="-93.6" width="187.2" height="93.6"/></clipPath>
-<clipPath id="g1front"><rect x="-93.6" y="0" width="187.2" height="93.6"/></clipPath>
-<linearGradient id="g1ringg" x1="-65.52" y1="0" x2="65.52" y2="0" gradientUnits="userSpaceOnUse">
+<filter id="g2soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.12"/></filter>
+<clipPath id="g2back"><rect x="-96.0" y="-96.0" width="192.0" height="96.0"/></clipPath>
+<clipPath id="g2front"><rect x="-96.0" y="0" width="192.0" height="96.0"/></clipPath>
+<linearGradient id="g2ringg" x1="-67.2" y1="0" x2="67.2" y2="0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
 </linearGradient>
 
 
-<clipPath id="g2pc"><circle cx="611.7" cy="599.1" r="31.2"/></clipPath>
-<filter id="g2surf" x="537" y="524" width="150" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01763 0.28846" numOctaves="5" seed="7"/>
+<clipPath id="g3pc"><circle cx="388.3" cy="599.1" r="32.0"/></clipPath>
+<filter id="g3surf" x="312" y="522" width="154" height="154" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01719 0.28125" numOctaves="5" seed="8"/>
   <feColorMatrix type="matrix" values="0.95 0 0 0 0.16 0.72 0 0 0 0.08 0.32 0 0 0 0.03 0 0 0 0 1"/>
 </filter>
-<filter id="g2storm" x="537" y="524" width="150" height="150" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05128 0.22436" numOctaves="3" seed="12"/>
+<filter id="g3storm" x="312" y="522" width="154" height="154" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05000 0.21875" numOctaves="3" seed="13"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
-<radialGradient id="g2shade" cx="597.6600000000001" cy="583.5" r="54.6" gradientUnits="userSpaceOnUse">
+<radialGradient id="g3shade" cx="373.90000000000003" cy="583.1" r="56.0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
   <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
   <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
 </radialGradient>
-<linearGradient id="g2rim" x1="580.5" y1="567.9" x2="630.4200000000001" y2="617.82" gradientUnits="userSpaceOnUse">
+<linearGradient id="g3rim" x1="356.3" y1="567.1" x2="407.5" y2="618.3000000000001" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
   <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="g2haze" cx="611.7" cy="599.1" r="42.120000000000005" gradientUnits="userSpaceOnUse">
+<radialGradient id="g3haze" cx="388.3" cy="599.1" r="43.2" gradientUnits="userSpaceOnUse">
   <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
 </radialGradient>
-<filter id="g2soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.09"/></filter>
-<clipPath id="g2back"><rect x="-93.6" y="-93.6" width="187.2" height="93.6"/></clipPath>
-<clipPath id="g2front"><rect x="-93.6" y="0" width="187.2" height="93.6"/></clipPath>
-<linearGradient id="g2ringg" x1="-65.52" y1="0" x2="65.52" y2="0" gradientUnits="userSpaceOnUse">
+<filter id="g3soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.12"/></filter>
+<clipPath id="g3back"><rect x="-96.0" y="-96.0" width="192.0" height="96.0"/></clipPath>
+<clipPath id="g3front"><rect x="-96.0" y="0" width="192.0" height="96.0"/></clipPath>
+<linearGradient id="g3ringg" x1="-67.2" y1="0" x2="67.2" y2="0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
 </linearGradient>
 
 
-<clipPath id="g3pc"><circle cx="388.3" cy="599.1" r="31.2"/></clipPath>
-<filter id="g3surf" x="313" y="524" width="150" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01763 0.28846" numOctaves="5" seed="8"/>
+<clipPath id="g4pc"><circle cx="319.3" cy="420.7" r="32.0"/></clipPath>
+<filter id="g4surf" x="242" y="344" width="154" height="154" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01719 0.28125" numOctaves="5" seed="9"/>
   <feColorMatrix type="matrix" values="0.3 0 0 0 0.06 0.5 0 0 0 0.1 0.85 0 0 0 0.22 0 0 0 0 1"/>
 </filter>
-<filter id="g3storm" x="313" y="524" width="150" height="150" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05128 0.22436" numOctaves="3" seed="13"/>
+<filter id="g4storm" x="242" y="344" width="154" height="154" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05000 0.21875" numOctaves="3" seed="14"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
-<radialGradient id="g3shade" cx="374.26" cy="583.5" r="54.6" gradientUnits="userSpaceOnUse">
+<radialGradient id="g4shade" cx="304.90000000000003" cy="404.7" r="56.0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
   <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
   <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
 </radialGradient>
-<linearGradient id="g3rim" x1="357.1" y1="567.9" x2="407.02" y2="617.82" gradientUnits="userSpaceOnUse">
+<linearGradient id="g4rim" x1="287.3" y1="388.7" x2="338.5" y2="439.9" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
   <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="g3haze" cx="388.3" cy="599.1" r="42.120000000000005" gradientUnits="userSpaceOnUse">
+<radialGradient id="g4haze" cx="319.3" cy="420.7" r="43.2" gradientUnits="userSpaceOnUse">
   <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
 </radialGradient>
-<filter id="g3soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.09"/></filter>
-<clipPath id="g3back"><rect x="-93.6" y="-93.6" width="187.2" height="93.6"/></clipPath>
-<clipPath id="g3front"><rect x="-93.6" y="0" width="187.2" height="93.6"/></clipPath>
-<linearGradient id="g3ringg" x1="-65.52" y1="0" x2="65.52" y2="0" gradientUnits="userSpaceOnUse">
+<filter id="g4soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.12"/></filter>
+<clipPath id="g4back"><rect x="-96.0" y="-96.0" width="192.0" height="96.0"/></clipPath>
+<clipPath id="g4front"><rect x="-96.0" y="0" width="192.0" height="96.0"/></clipPath>
+<linearGradient id="g4ringg" x1="-67.2" y1="0" x2="67.2" y2="0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
 </linearGradient>
 
 
-<clipPath id="g4pc"><circle cx="319.3" cy="420.7" r="31.2"/></clipPath>
-<filter id="g4surf" x="244" y="346" width="150" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01763 0.28846" numOctaves="5" seed="9"/>
+<clipPath id="g5pc"><circle cx="747.5" cy="301.7" r="32.0"/></clipPath>
+<filter id="g5surf" x="671" y="225" width="154" height="154" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01719 0.28125" numOctaves="5" seed="10"/>
   <feColorMatrix type="matrix" values="0.3 0 0 0 0.06 0.5 0 0 0 0.1 0.85 0 0 0 0.22 0 0 0 0 1"/>
 </filter>
-<filter id="g4storm" x="244" y="346" width="150" height="150" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05128 0.22436" numOctaves="3" seed="14"/>
+<filter id="g5storm" x="671" y="225" width="154" height="154" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05000 0.21875" numOctaves="3" seed="15"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
-<radialGradient id="g4shade" cx="305.26" cy="405.09999999999997" r="54.6" gradientUnits="userSpaceOnUse">
+<radialGradient id="g5shade" cx="733.1" cy="285.7" r="56.0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
   <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
   <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
 </radialGradient>
-<linearGradient id="g4rim" x1="288.1" y1="389.5" x2="338.02" y2="439.41999999999996" gradientUnits="userSpaceOnUse">
+<linearGradient id="g5rim" x1="715.5" y1="269.7" x2="766.7" y2="320.9" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
   <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="g4haze" cx="319.3" cy="420.7" r="42.120000000000005" gradientUnits="userSpaceOnUse">
+<radialGradient id="g5haze" cx="747.5" cy="301.7" r="43.2" gradientUnits="userSpaceOnUse">
   <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
 </radialGradient>
-<filter id="g4soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.09"/></filter>
-<clipPath id="g4back"><rect x="-93.6" y="-93.6" width="187.2" height="93.6"/></clipPath>
-<clipPath id="g4front"><rect x="-93.6" y="0" width="187.2" height="93.6"/></clipPath>
-<linearGradient id="g4ringg" x1="-65.52" y1="0" x2="65.52" y2="0" gradientUnits="userSpaceOnUse">
+<filter id="g5soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.12"/></filter>
+<clipPath id="g5back"><rect x="-96.0" y="-96.0" width="192.0" height="96.0"/></clipPath>
+<clipPath id="g5front"><rect x="-96.0" y="0" width="192.0" height="96.0"/></clipPath>
+<linearGradient id="g5ringg" x1="-67.2" y1="0" x2="67.2" y2="0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
 </linearGradient>
 
 
-<clipPath id="g5pc"><circle cx="747.5" cy="301.7" r="31.2"/></clipPath>
-<filter id="g5surf" x="673" y="227" width="150" height="150" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01763 0.28846" numOctaves="5" seed="10"/>
+<clipPath id="g6pc"><circle cx="747.5" cy="638.3" r="32.0"/></clipPath>
+<filter id="g6surf" x="671" y="562" width="154" height="154" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01719 0.28125" numOctaves="5" seed="11"/>
   <feColorMatrix type="matrix" values="0.3 0 0 0 0.06 0.5 0 0 0 0.1 0.85 0 0 0 0.22 0 0 0 0 1"/>
 </filter>
-<filter id="g5storm" x="673" y="227" width="150" height="150" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05128 0.22436" numOctaves="3" seed="15"/>
+<filter id="g6storm" x="671" y="562" width="154" height="154" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05000 0.21875" numOctaves="3" seed="16"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
-<radialGradient id="g5shade" cx="733.46" cy="286.09999999999997" r="54.6" gradientUnits="userSpaceOnUse">
+<radialGradient id="g6shade" cx="733.1" cy="622.3" r="56.0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
   <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
   <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
 </radialGradient>
-<linearGradient id="g5rim" x1="716.3" y1="270.5" x2="766.22" y2="320.41999999999996" gradientUnits="userSpaceOnUse">
+<linearGradient id="g6rim" x1="715.5" y1="606.3" x2="766.7" y2="657.5" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
   <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="g5haze" cx="747.5" cy="301.7" r="42.120000000000005" gradientUnits="userSpaceOnUse">
+<radialGradient id="g6haze" cx="747.5" cy="638.3" r="43.2" gradientUnits="userSpaceOnUse">
   <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
 </radialGradient>
-<filter id="g5soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.09"/></filter>
-<clipPath id="g5back"><rect x="-93.6" y="-93.6" width="187.2" height="93.6"/></clipPath>
-<clipPath id="g5front"><rect x="-93.6" y="0" width="187.2" height="93.6"/></clipPath>
-<linearGradient id="g5ringg" x1="-65.52" y1="0" x2="65.52" y2="0" gradientUnits="userSpaceOnUse">
+<filter id="g6soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.12"/></filter>
+<clipPath id="g6back"><rect x="-96.0" y="-96.0" width="192.0" height="96.0"/></clipPath>
+<clipPath id="g6front"><rect x="-96.0" y="0" width="192.0" height="96.0"/></clipPath>
+<linearGradient id="g6ringg" x1="-67.2" y1="0" x2="67.2" y2="0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
 </linearGradient>
 
 
-<clipPath id="g6pc"><circle cx="747.5" cy="638.3" r="27.7"/></clipPath>
-<filter id="g6surf" x="681" y="572" width="133" height="133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01986 0.32491" numOctaves="5" seed="11"/>
+<clipPath id="g7pc"><circle cx="252.5" cy="638.3" r="29.6"/></clipPath>
+<filter id="g7surf" x="181" y="567" width="142" height="142" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01858 0.30405" numOctaves="5" seed="12"/>
   <feColorMatrix type="matrix" values="0.3 0 0 0 0.06 0.5 0 0 0 0.1 0.85 0 0 0 0.22 0 0 0 0 1"/>
 </filter>
-<filter id="g6storm" x="681" y="572" width="133" height="133" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05776 0.25271" numOctaves="3" seed="16"/>
+<filter id="g7storm" x="181" y="567" width="142" height="142" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05405 0.23649" numOctaves="3" seed="17"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
-<radialGradient id="g6shade" cx="735.035" cy="624.4499999999999" r="48.475" gradientUnits="userSpaceOnUse">
+<radialGradient id="g7shade" cx="239.18" cy="623.5" r="51.800000000000004" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
   <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
   <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
 </radialGradient>
-<linearGradient id="g6rim" x1="719.8" y1="610.5999999999999" x2="764.12" y2="654.92" gradientUnits="userSpaceOnUse">
+<linearGradient id="g7rim" x1="222.9" y1="608.6999999999999" x2="270.26" y2="656.06" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
   <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="g6haze" cx="747.5" cy="638.3" r="37.395" gradientUnits="userSpaceOnUse">
+<radialGradient id="g7haze" cx="252.5" cy="638.3" r="39.96000000000001" gradientUnits="userSpaceOnUse">
   <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
 </radialGradient>
-<filter id="g6soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="0.97"/></filter>
-<clipPath id="g6back"><rect x="-83.1" y="-83.1" width="166.2" height="83.1"/></clipPath>
-<clipPath id="g6front"><rect x="-83.1" y="0" width="166.2" height="83.1"/></clipPath>
-<linearGradient id="g6ringg" x1="-58.17" y1="0" x2="58.17" y2="0" gradientUnits="userSpaceOnUse">
+<filter id="g7soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.04"/></filter>
+<clipPath id="g7back"><rect x="-88.80000000000001" y="-88.80000000000001" width="177.60000000000002" height="88.80000000000001"/></clipPath>
+<clipPath id="g7front"><rect x="-88.80000000000001" y="0" width="177.60000000000002" height="88.80000000000001"/></clipPath>
+<linearGradient id="g7ringg" x1="-62.160000000000004" y1="0" x2="62.160000000000004" y2="0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
 </linearGradient>
 
 
-<clipPath id="g7pc"><circle cx="252.5" cy="638.3" r="27.7"/></clipPath>
-<filter id="g7surf" x="186" y="572" width="133" height="133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01986 0.32491" numOctaves="5" seed="12"/>
-  <feColorMatrix type="matrix" values="0.3 0 0 0 0.06 0.5 0 0 0 0.1 0.85 0 0 0 0.22 0 0 0 0 1"/>
-</filter>
-<filter id="g7storm" x="186" y="572" width="133" height="133" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05776 0.25271" numOctaves="3" seed="17"/>
-  <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
-</filter>
-<radialGradient id="g7shade" cx="240.035" cy="624.4499999999999" r="48.475" gradientUnits="userSpaceOnUse">
-  <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
-  <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
-  <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
-</radialGradient>
-<linearGradient id="g7rim" x1="224.8" y1="610.5999999999999" x2="269.12" y2="654.92" gradientUnits="userSpaceOnUse">
-  <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
-  <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
-</linearGradient>
-<radialGradient id="g7haze" cx="252.5" cy="638.3" r="37.395" gradientUnits="userSpaceOnUse">
-  <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
-  <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
-</radialGradient>
-<filter id="g7soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="0.97"/></filter>
-<clipPath id="g7back"><rect x="-83.1" y="-83.1" width="166.2" height="83.1"/></clipPath>
-<clipPath id="g7front"><rect x="-83.1" y="0" width="166.2" height="83.1"/></clipPath>
-<linearGradient id="g7ringg" x1="-58.17" y1="0" x2="58.17" y2="0" gradientUnits="userSpaceOnUse">
-  <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
-  <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
-</linearGradient>
-
-
-<clipPath id="g8pc"><circle cx="252.5" cy="301.7" r="27.7"/></clipPath>
-<filter id="g8surf" x="186" y="235" width="133" height="133" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-  <feTurbulence type="fractalNoise" baseFrequency="0.01986 0.32491" numOctaves="5" seed="13"/>
+<clipPath id="g8pc"><circle cx="252.5" cy="301.7" r="29.6"/></clipPath>
+<filter id="g8surf" x="181" y="231" width="142" height="142" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feTurbulence type="fractalNoise" baseFrequency="0.01858 0.30405" numOctaves="5" seed="13"/>
   <feColorMatrix type="matrix" values="0.22 0 0 0 0.04 0.62 0 0 0 0.14 0.92 0 0 0 0.26 0 0 0 0 1"/>
 </filter>
-<filter id="g8storm" x="186" y="235" width="133" height="133" filterUnits="userSpaceOnUse">
-  <feTurbulence type="turbulence" baseFrequency="0.05776 0.25271" numOctaves="3" seed="18"/>
+<filter id="g8storm" x="181" y="231" width="142" height="142" filterUnits="userSpaceOnUse">
+  <feTurbulence type="turbulence" baseFrequency="0.05405 0.23649" numOctaves="3" seed="18"/>
   <feColorMatrix type="matrix" values="0 0 0 0 .85 0 0 0 0 .80 0 0 0 0 1 2.2 0 0 0 -.55"/>
 </filter>
-<radialGradient id="g8shade" cx="240.035" cy="287.84999999999997" r="48.475" gradientUnits="userSpaceOnUse">
+<radialGradient id="g8shade" cx="239.18" cy="286.9" r="51.800000000000004" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#FFF7ED" stop-opacity=".28"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/>
   <stop offset=".42" stop-color="#03030C" stop-opacity=".45"/><stop offset=".6" stop-color="#03030C" stop-opacity=".9"/>
   <stop offset=".8" stop-color="#03030C" stop-opacity="1"/>
 </radialGradient>
-<linearGradient id="g8rim" x1="224.8" y1="274.0" x2="269.12" y2="318.32" gradientUnits="userSpaceOnUse">
+<linearGradient id="g8rim" x1="222.9" y1="272.09999999999997" x2="270.26" y2="319.46" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#BFDBFE" stop-opacity=".95"/><stop offset=".45" stop-color="#A78BFA" stop-opacity=".45"/>
   <stop offset=".75" stop-color="#A78BFA" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="g8haze" cx="252.5" cy="301.7" r="37.395" gradientUnits="userSpaceOnUse">
+<radialGradient id="g8haze" cx="252.5" cy="301.7" r="39.96000000000001" gradientUnits="userSpaceOnUse">
   <stop offset=".72" stop-color="#818CF8" stop-opacity=".0"/><stop offset=".745" stop-color="#93C5FD" stop-opacity=".28"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
 </radialGradient>
-<filter id="g8soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="0.97"/></filter>
-<clipPath id="g8back"><rect x="-83.1" y="-83.1" width="166.2" height="83.1"/></clipPath>
-<clipPath id="g8front"><rect x="-83.1" y="0" width="166.2" height="83.1"/></clipPath>
-<linearGradient id="g8ringg" x1="-58.17" y1="0" x2="58.17" y2="0" gradientUnits="userSpaceOnUse">
+<filter id="g8soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.04"/></filter>
+<clipPath id="g8back"><rect x="-88.80000000000001" y="-88.80000000000001" width="177.60000000000002" height="88.80000000000001"/></clipPath>
+<clipPath id="g8front"><rect x="-88.80000000000001" y="0" width="177.60000000000002" height="88.80000000000001"/></clipPath>
+<linearGradient id="g8ringg" x1="-62.160000000000004" y1="0" x2="62.160000000000004" y2="0" gradientUnits="userSpaceOnUse">
   <stop offset="0" stop-color="#E9D5FF" stop-opacity=".9"/><stop offset=".5" stop-color="#C7D2FE" stop-opacity=".55"/>
   <stop offset="1" stop-color="#6366F1" stop-opacity=".25"/>
 </linearGradient>
@@ -649,16 +649,16 @@
 <text x="48" y="134" font-size="14.5" fill="#A3A8D4">Planet size is stars. Light trails join projects that share a language or a topic.</text>
 <ellipse cx="500.0" cy="470" rx="190" ry="159.6" fill="none" stroke="#C7D2FE" stroke-opacity=".14" stroke-width="1"/>
 <ellipse cx="500.0" cy="470" rx="350" ry="238.0" fill="none" stroke="#C7D2FE" stroke-opacity=".14" stroke-width="1"/>
-<path class="flow" d="M500.0,310.4 Q536.3,460.1 611.7,599.1" fill="none" stroke="#A5B4FC" stroke-opacity="0.50" stroke-width="1.2"/>
-<path class="flow" d="M500.0,310.4 Q463.7,460.1 388.3,599.1" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M500.0,310.4 Q463.7,460.1 388.3,599.1" fill="none" stroke="#A5B4FC" stroke-opacity="0.50" stroke-width="1.2"/>
 <path class="flow" d="M500.0,310.4 Q441.3,402.1 319.3,420.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M500.0,310.4 Q580.4,363.4 747.5,301.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
 <path class="flow" d="M500.0,310.4 Q419.6,472.8 252.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
-<path class="flow" d="M680.7,420.7 Q595.0,495.9 611.7,599.1" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
-<path class="flow" d="M388.3,599.1 Q405.0,495.9 319.3,420.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.50" stroke-width="1.2"/>
-<path class="flow" d="M388.3,599.1 Q544.1,457.3 747.5,301.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
-<path class="flow" d="M388.3,599.1 Q544.1,566.7 747.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
-<path class="flow" d="M388.3,599.1 Q383.3,566.7 252.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
-<path class="flow" d="M319.3,420.7 Q521.7,399.3 747.5,301.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M680.7,420.7 Q500.0,437.9 319.3,420.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M680.7,420.7 Q639.2,399.3 747.5,301.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M680.7,420.7 Q639.2,508.7 747.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M680.7,420.7 Q478.3,508.7 252.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M611.7,599.1 Q500.0,553.9 388.3,599.1" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
+<path class="flow" d="M319.3,420.7 Q521.7,399.3 747.5,301.7" fill="none" stroke="#A5B4FC" stroke-opacity="0.50" stroke-width="1.2"/>
 <path class="flow" d="M319.3,420.7 Q521.7,508.7 747.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
 <path class="flow" d="M319.3,420.7 Q360.8,508.7 252.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
 <path class="flow" d="M747.5,301.7 Q660.9,470.0 747.5,638.3" fill="none" stroke="#A5B4FC" stroke-opacity="0.38" stroke-width="1.2"/>
@@ -683,165 +683,165 @@
 <g transform="translate(500.0 310.4) rotate(-20)"><g clip-path="url(#g0front)"><ellipse rx="48.3" ry="8.2" fill="none" stroke="url(#g0ringg)" stroke-width="0.27" opacity="0.35"/><ellipse rx="52.7" ry="9.0" fill="none" stroke="url(#g0ringg)" stroke-width="0.73" opacity="0.55"/><ellipse rx="57.1" ry="9.7" fill="none" stroke="url(#g0ringg)" stroke-width="0.23" opacity="0.3"/><ellipse rx="60.5" ry="10.3" fill="none" stroke="url(#g0ringg)" stroke-width="1.13" opacity="0.42"/><ellipse rx="66.3" ry="11.3" fill="none" stroke="url(#g0ringg)" stroke-width="0.18" opacity="0.25"/><ellipse rx="70.7" ry="12.0" fill="none" stroke="url(#g0ringg)" stroke-width="0.45" opacity="0.3"/></g></g>
 
 
-<text x="500.0" y="364.4" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">sentinel-ai</text><text x="500.0" y="380.4" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#E8C547">●</tspan> JavaScript  <tspan fill="#FCD34D">★</tspan> 3</text>
+<text x="500.0" y="364.4" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">sentinel-ai</text><text x="500.0" y="380.4" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#E8C547">●</tspan> JavaScript  <tspan fill="#FCD34D">★</tspan> 4</text>
 </g></a>
-<a href="https://github.com/Pranay-Kumar-02/pranay-portfolio" target="_blank"><g>
-<circle cx="680.7" cy="420.7" r="42.120000000000005" fill="url(#g1haze)"/>
+<a href="https://github.com/Pranay-Kumar-02/elucis-ai" target="_blank"><g>
+<circle cx="680.7" cy="420.7" r="43.2" fill="url(#g1haze)"/>
 
 
 <g clip-path="url(#g1pc)">
   <g transform="rotate(-13 680.7 420.7)"><g>
-  <rect x="606" y="346" width="150" height="150" filter="url(#g1surf)"/>
-  <rect x="606" y="346" width="150" height="150" filter="url(#g1storm)" opacity=".18"/>
+  <rect x="604" y="344" width="154" height="154" filter="url(#g1surf)"/>
+  <rect x="604" y="344" width="154" height="154" filter="url(#g1storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="680.7" cy="420.7" r="31.2" fill="url(#g1shade)"/>
+  <circle cx="680.7" cy="420.7" r="32.0" fill="url(#g1shade)"/>
 </g>
-<circle cx="680.7" cy="420.7" r="30.2" fill="none" stroke="url(#g1rim)" stroke-width="1.6" filter="url(#g1soft)"/>
-<circle cx="680.7" cy="420.7" r="30.7" fill="none" stroke="url(#g1rim)" stroke-width="1" opacity=".8"/>
+<circle cx="680.7" cy="420.7" r="31.0" fill="none" stroke="url(#g1rim)" stroke-width="1.6" filter="url(#g1soft)"/>
+<circle cx="680.7" cy="420.7" r="31.5" fill="none" stroke="url(#g1rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="680.7" y="471.9" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">pranay-portfolio</text><text x="680.7" y="487.9" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#E8784A">●</tspan> HTML  <tspan fill="#FCD34D">★</tspan> 2</text>
+<text x="680.7" y="472.7" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">elucis-ai</text><text x="680.7" y="488.7" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 3</text>
 </g></a>
-<a href="https://github.com/Pranay-Kumar-02/spendly" target="_blank"><g>
-<circle cx="611.7" cy="599.1" r="42.120000000000005" fill="url(#g2haze)"/>
+<a href="https://github.com/Pranay-Kumar-02/pranay-portfolio" target="_blank"><g>
+<circle cx="611.7" cy="599.1" r="43.2" fill="url(#g2haze)"/>
 
 
 <g clip-path="url(#g2pc)">
   <g transform="rotate(-6 611.7 599.1)"><g>
-  <rect x="537" y="524" width="150" height="150" filter="url(#g2surf)"/>
-  <rect x="537" y="524" width="150" height="150" filter="url(#g2storm)" opacity=".18"/>
+  <rect x="535" y="522" width="154" height="154" filter="url(#g2surf)"/>
+  <rect x="535" y="522" width="154" height="154" filter="url(#g2storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="611.7" cy="599.1" r="31.2" fill="url(#g2shade)"/>
+  <circle cx="611.7" cy="599.1" r="32.0" fill="url(#g2shade)"/>
 </g>
-<circle cx="611.7" cy="599.1" r="30.2" fill="none" stroke="url(#g2rim)" stroke-width="1.6" filter="url(#g2soft)"/>
-<circle cx="611.7" cy="599.1" r="30.7" fill="none" stroke="url(#g2rim)" stroke-width="1" opacity=".8"/>
+<circle cx="611.7" cy="599.1" r="31.0" fill="none" stroke="url(#g2rim)" stroke-width="1.6" filter="url(#g2soft)"/>
+<circle cx="611.7" cy="599.1" r="31.5" fill="none" stroke="url(#g2rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="611.7" y="650.4" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">spendly</text><text x="611.7" y="666.4" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#E8C547">●</tspan> JavaScript  <tspan fill="#FCD34D">★</tspan> 2</text>
+<text x="611.7" y="651.1" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">pranay-portfolio</text><text x="611.7" y="667.1" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#E8784A">●</tspan> HTML  <tspan fill="#FCD34D">★</tspan> 3</text>
 </g></a>
-<a href="https://github.com/Pranay-Kumar-02/supportflow-ai" target="_blank"><g>
-<circle cx="388.3" cy="599.1" r="42.120000000000005" fill="url(#g3haze)"/>
+<a href="https://github.com/Pranay-Kumar-02/spendly" target="_blank"><g>
+<circle cx="388.3" cy="599.1" r="43.2" fill="url(#g3haze)"/>
 
 
 <g clip-path="url(#g3pc)">
   <g transform="rotate(1 388.3 599.1)"><g>
-  <rect x="313" y="524" width="150" height="150" filter="url(#g3surf)"/>
-  <rect x="313" y="524" width="150" height="150" filter="url(#g3storm)" opacity=".18"/>
+  <rect x="312" y="522" width="154" height="154" filter="url(#g3surf)"/>
+  <rect x="312" y="522" width="154" height="154" filter="url(#g3storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="388.3" cy="599.1" r="31.2" fill="url(#g3shade)"/>
+  <circle cx="388.3" cy="599.1" r="32.0" fill="url(#g3shade)"/>
 </g>
-<circle cx="388.3" cy="599.1" r="30.2" fill="none" stroke="url(#g3rim)" stroke-width="1.6" filter="url(#g3soft)"/>
-<circle cx="388.3" cy="599.1" r="30.7" fill="none" stroke="url(#g3rim)" stroke-width="1" opacity=".8"/>
+<circle cx="388.3" cy="599.1" r="31.0" fill="none" stroke="url(#g3rim)" stroke-width="1.6" filter="url(#g3soft)"/>
+<circle cx="388.3" cy="599.1" r="31.5" fill="none" stroke="url(#g3rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="388.3" y="650.4" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">supportflow-ai</text><text x="388.3" y="666.4" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 2</text>
+<text x="388.3" y="651.1" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">spendly</text><text x="388.3" y="667.1" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#E8C547">●</tspan> JavaScript  <tspan fill="#FCD34D">★</tspan> 3</text>
 </g></a>
-<a href="https://github.com/Pranay-Kumar-02/textora-engine" target="_blank"><g>
-<circle cx="319.3" cy="420.7" r="42.120000000000005" fill="url(#g4haze)"/>
+<a href="https://github.com/Pranay-Kumar-02/supportflow-ai" target="_blank"><g>
+<circle cx="319.3" cy="420.7" r="43.2" fill="url(#g4haze)"/>
 
 
 <g clip-path="url(#g4pc)">
   <g transform="rotate(8 319.3 420.7)"><g>
-  <rect x="244" y="346" width="150" height="150" filter="url(#g4surf)"/>
-  <rect x="244" y="346" width="150" height="150" filter="url(#g4storm)" opacity=".18"/>
+  <rect x="242" y="344" width="154" height="154" filter="url(#g4surf)"/>
+  <rect x="242" y="344" width="154" height="154" filter="url(#g4storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="319.3" cy="420.7" r="31.2" fill="url(#g4shade)"/>
+  <circle cx="319.3" cy="420.7" r="32.0" fill="url(#g4shade)"/>
 </g>
-<circle cx="319.3" cy="420.7" r="30.2" fill="none" stroke="url(#g4rim)" stroke-width="1.6" filter="url(#g4soft)"/>
-<circle cx="319.3" cy="420.7" r="30.7" fill="none" stroke="url(#g4rim)" stroke-width="1" opacity=".8"/>
+<circle cx="319.3" cy="420.7" r="31.0" fill="none" stroke="url(#g4rim)" stroke-width="1.6" filter="url(#g4soft)"/>
+<circle cx="319.3" cy="420.7" r="31.5" fill="none" stroke="url(#g4rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="319.3" y="471.9" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">textora-engine</text><text x="319.3" y="487.9" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 2</text>
+<text x="319.3" y="472.7" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">supportflow-ai</text><text x="319.3" y="488.7" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 3</text>
 </g></a>
-<a href="https://github.com/Pranay-Kumar-02/veyra-visual-compiler" target="_blank"><g>
-<circle cx="747.5" cy="301.7" r="42.120000000000005" fill="url(#g5haze)"/>
+<a href="https://github.com/Pranay-Kumar-02/textora-engine" target="_blank"><g>
+<circle cx="747.5" cy="301.7" r="43.2" fill="url(#g5haze)"/>
 
 
 <g clip-path="url(#g5pc)">
   <g transform="rotate(15 747.5 301.7)"><g>
-  <rect x="673" y="227" width="150" height="150" filter="url(#g5surf)"/>
-  <rect x="673" y="227" width="150" height="150" filter="url(#g5storm)" opacity=".18"/>
+  <rect x="671" y="225" width="154" height="154" filter="url(#g5surf)"/>
+  <rect x="671" y="225" width="154" height="154" filter="url(#g5storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="747.5" cy="301.7" r="31.2" fill="url(#g5shade)"/>
+  <circle cx="747.5" cy="301.7" r="32.0" fill="url(#g5shade)"/>
 </g>
-<circle cx="747.5" cy="301.7" r="30.2" fill="none" stroke="url(#g5rim)" stroke-width="1.6" filter="url(#g5soft)"/>
-<circle cx="747.5" cy="301.7" r="30.7" fill="none" stroke="url(#g5rim)" stroke-width="1" opacity=".8"/>
+<circle cx="747.5" cy="301.7" r="31.0" fill="none" stroke="url(#g5rim)" stroke-width="1.6" filter="url(#g5soft)"/>
+<circle cx="747.5" cy="301.7" r="31.5" fill="none" stroke="url(#g5rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="747.5" y="353.0" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">veyra-visual-compiler</text><text x="747.5" y="369.0" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 2</text>
+<text x="747.5" y="353.7" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">textora-engine</text><text x="747.5" y="369.7" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 3</text>
 </g></a>
-<a href="https://github.com/Pranay-Kumar-02/elucis-ai" target="_blank"><g>
-<circle cx="747.5" cy="638.3" r="37.395" fill="url(#g6haze)"/>
+<a href="https://github.com/Pranay-Kumar-02/veyra-visual-compiler" target="_blank"><g>
+<circle cx="747.5" cy="638.3" r="43.2" fill="url(#g6haze)"/>
 
 
 <g clip-path="url(#g6pc)">
   <g transform="rotate(22 747.5 638.3)"><g>
-  <rect x="681" y="572" width="133" height="133" filter="url(#g6surf)"/>
-  <rect x="681" y="572" width="133" height="133" filter="url(#g6storm)" opacity=".18"/>
+  <rect x="671" y="562" width="154" height="154" filter="url(#g6surf)"/>
+  <rect x="671" y="562" width="154" height="154" filter="url(#g6storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="747.5" cy="638.3" r="27.7" fill="url(#g6shade)"/>
+  <circle cx="747.5" cy="638.3" r="32.0" fill="url(#g6shade)"/>
 </g>
-<circle cx="747.5" cy="638.3" r="26.7" fill="none" stroke="url(#g6rim)" stroke-width="1.4" filter="url(#g6soft)"/>
-<circle cx="747.5" cy="638.3" r="27.2" fill="none" stroke="url(#g6rim)" stroke-width="1" opacity=".8"/>
+<circle cx="747.5" cy="638.3" r="31.0" fill="none" stroke="url(#g6rim)" stroke-width="1.6" filter="url(#g6soft)"/>
+<circle cx="747.5" cy="638.3" r="31.5" fill="none" stroke="url(#g6rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="747.5" y="686.0" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">elucis-ai</text><text x="747.5" y="702.0" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 1</text>
+<text x="747.5" y="690.3" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">veyra-visual-compiler</text><text x="747.5" y="706.3" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 3</text>
 </g></a>
 <a href="https://github.com/Pranay-Kumar-02/flux-v2x" target="_blank"><g>
-<circle cx="252.5" cy="638.3" r="37.395" fill="url(#g7haze)"/>
+<circle cx="252.5" cy="638.3" r="39.96000000000001" fill="url(#g7haze)"/>
 
 
 <g clip-path="url(#g7pc)">
   <g transform="rotate(29 252.5 638.3)"><g>
-  <rect x="186" y="572" width="133" height="133" filter="url(#g7surf)"/>
-  <rect x="186" y="572" width="133" height="133" filter="url(#g7storm)" opacity=".18"/>
+  <rect x="181" y="567" width="142" height="142" filter="url(#g7surf)"/>
+  <rect x="181" y="567" width="142" height="142" filter="url(#g7storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="252.5" cy="638.3" r="27.7" fill="url(#g7shade)"/>
+  <circle cx="252.5" cy="638.3" r="29.6" fill="url(#g7shade)"/>
 </g>
-<circle cx="252.5" cy="638.3" r="26.7" fill="none" stroke="url(#g7rim)" stroke-width="1.4" filter="url(#g7soft)"/>
-<circle cx="252.5" cy="638.3" r="27.2" fill="none" stroke="url(#g7rim)" stroke-width="1" opacity=".8"/>
+<circle cx="252.5" cy="638.3" r="28.6" fill="none" stroke="url(#g7rim)" stroke-width="1.5" filter="url(#g7soft)"/>
+<circle cx="252.5" cy="638.3" r="29.1" fill="none" stroke="url(#g7rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="252.5" y="686.0" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">flux-v2x</text><text x="252.5" y="702.0" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 1</text>
+<text x="252.5" y="687.9" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">flux-v2x</text><text x="252.5" y="703.9" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#5B8FD6">●</tspan> Python  <tspan fill="#FCD34D">★</tspan> 2</text>
 </g></a>
 <a href="https://github.com/Pranay-Kumar-02/trafiora" target="_blank"><g>
-<circle cx="252.5" cy="301.7" r="37.395" fill="url(#g8haze)"/>
+<circle cx="252.5" cy="301.7" r="39.96000000000001" fill="url(#g8haze)"/>
 
 
 <g clip-path="url(#g8pc)">
   <g transform="rotate(36 252.5 301.7)"><g>
-  <rect x="186" y="235" width="133" height="133" filter="url(#g8surf)"/>
-  <rect x="186" y="235" width="133" height="133" filter="url(#g8storm)" opacity=".18"/>
+  <rect x="181" y="231" width="142" height="142" filter="url(#g8surf)"/>
+  <rect x="181" y="231" width="142" height="142" filter="url(#g8storm)" opacity=".18"/>
   </g></g>
   
-  <circle cx="252.5" cy="301.7" r="27.7" fill="url(#g8shade)"/>
+  <circle cx="252.5" cy="301.7" r="29.6" fill="url(#g8shade)"/>
 </g>
-<circle cx="252.5" cy="301.7" r="26.7" fill="none" stroke="url(#g8rim)" stroke-width="1.4" filter="url(#g8soft)"/>
-<circle cx="252.5" cy="301.7" r="27.2" fill="none" stroke="url(#g8rim)" stroke-width="1" opacity=".8"/>
+<circle cx="252.5" cy="301.7" r="28.6" fill="none" stroke="url(#g8rim)" stroke-width="1.5" filter="url(#g8soft)"/>
+<circle cx="252.5" cy="301.7" r="29.1" fill="none" stroke="url(#g8rim)" stroke-width="1" opacity=".8"/>
 
 
 
-<text x="252.5" y="349.4" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">trafiora</text><text x="252.5" y="365.4" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#3FA4E8">●</tspan> TypeScript  <tspan fill="#FCD34D">★</tspan> 1</text>
+<text x="252.5" y="351.3" text-anchor="middle" font-size="13.5" font-weight="600" fill="#F1F0FF">trafiora</text><text x="252.5" y="367.3" text-anchor="middle" font-size="11" class="mono" fill="#8F94C4"><tspan fill="#3FA4E8">●</tspan> TypeScript  <tspan fill="#FCD34D">★</tspan> 2</text>
 </g></a>
 <circle cx="53" cy="824" r="4.5" fill="#5B8FD6"/><text x="64" y="828" font-size="12" class="mono" fill="#B4B8E0">Python · 5</text>
 <circle cx="163.0" cy="824" r="4.5" fill="#E8C547"/><text x="174.0" y="828" font-size="12" class="mono" fill="#B4B8E0">JavaScript · 2</text>
 <circle cx="303.4" cy="824" r="4.5" fill="#E8784A"/><text x="314.4" y="828" font-size="12" class="mono" fill="#B4B8E0">HTML · 1</text>
 <circle cx="398.2" cy="824" r="4.5" fill="#3FA4E8"/><text x="409.2" y="828" font-size="12" class="mono" fill="#B4B8E0">TypeScript · 1</text>
-<text x="952" y="828" text-anchor="end" font-size="11" class="mono" fill="#5E6390" letter-spacing="1.5">9 PLANETS · 16 ★</text>
+<text x="952" y="828" text-anchor="end" font-size="11" class="mono" fill="#5E6390" letter-spacing="1.5">9 PLANETS · 26 ★</text>
 </g>
 <rect x=".5" y=".5" width="999" height="859" rx="22" fill="none" stroke="#C7D2FE" stroke-opacity=".12"/>
 </svg>
